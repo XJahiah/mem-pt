@@ -1,0 +1,24 @@
+{
+  "group_id": "G6427",
+  "items": [
+    {
+      "kind": "contrast_a",
+      "question": "A testing team spends 2 days setting up equipment. In its time records, a full day represents 24 hours, and a scheduled workday represents 12 hours. Its total testing time is recorded as 4 full days. The team tests for 12 hours per day and then spends 3 days writing its report. These stages take place one after another without any days off. How many days does the team spend on the entire project?",
+      "answer": "The testing time is recorded in full days, each representing 24 hours. The fixed total testing time is therefore 4 × 24 = 96 hours.\nAt 12 testing hours per day, testing takes 96 ÷ 12 = 8 days.\nThe entire project takes 2 + 8 + 3 = 13 days.\n#### 13",
+      "covers": [
+        6427
+      ],
+      "audit": "变化短语为“full days”，对应B的“scheduled workdays”；短语内无数字。关键算式：4×24=96小时，96÷12=8天；总计2+8+3=13天。验算：(13−2−3)×12=96=4×24小时。若误用B的操作，则得2+(4×12÷12)+3=9天，不等于13天。两题仅该短语不同，其余文字及标点完全一致，数字和数量词的顺序一致。"
+    },
+    {
+      "kind": "contrast_b",
+      "question": "A testing team spends 2 days setting up equipment. In its time records, a full day represents 24 hours, and a scheduled workday represents 12 hours. Its total testing time is recorded as 4 scheduled workdays. The team tests for 12 hours per day and then spends 3 days writing its report. These stages take place one after another without any days off. How many days does the team spend on the entire project?",
+      "answer": "The testing time is recorded in scheduled workdays, each representing 12 hours. The fixed total testing time is therefore 4 × 12 = 48 hours.\nAt 12 testing hours per day, testing takes 48 ÷ 12 = 4 days.\nThe entire project takes 2 + 4 + 3 = 9 days.\n#### 9",
+      "covers": [
+        6427
+      ],
+      "audit": "变化短语为“scheduled workdays”，对应A的“full days”；短语内无数字。关键算式：4×12=48小时，48÷12=4天；总计2+4+3=9天。验算：(9−2−3)×12=48=4×12小时。若误用A的操作，则得2+(4×24÷12)+3=13天，不等于9天。共同题干明确定义两种时间单位，区别仅在累计工作量采用哪种单位记录。"
+    }
+  ],
+  "issue": ""
+}

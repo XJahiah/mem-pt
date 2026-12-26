@@ -1,0 +1,112 @@
+{
+  "source": {
+    "questions": 222,
+    "answers": 7104,
+    "n": 32,
+    "zero": 62
+  },
+  "counts": {
+    "drop": 43,
+    "hold": 92,
+    "rescore": 11,
+    "retain": 76
+  },
+  "reference_equations_checked": 348,
+  "new_holds": [
+    129,
+    598,
+    868,
+    1393,
+    3023,
+    3341,
+    3943,
+    4070,
+    4389,
+    5920,
+    6314,
+    7131
+  ],
+  "banks": {
+    "1": 76,
+    "2": 0,
+    "3": 1,
+    "4": 10
+  },
+  "original_zero_by_action": {
+    "drop": 22,
+    "hold": 22,
+    "retain": 14,
+    "rescore": 4
+  },
+  "correctness_changes": {
+    "questions": 12,
+    "answers": 297,
+    "ids": [
+      191,
+      218,
+      229,
+      402,
+      3433,
+      4121,
+      5521,
+      5597,
+      6272,
+      6963,
+      7002,
+      7323
+    ]
+  },
+  "bank1": {
+    "answers": 2432,
+    "histogram": {
+      "0": 14,
+      "1": 10,
+      "2": 7,
+      "3": 12,
+      "4": 12,
+      "5": 5,
+      "6": 10,
+      "7": 6
+    },
+    "zero_ids": [
+      604,
+      1692,
+      2401,
+      3645,
+      3756,
+      4128,
+      4379,
+      4555,
+      5488,
+      5496,
+      5591,
+      6286,
+      6415,
+      6737
+    ],
+    "statuses": {
+      "other_wrong_final": 2095,
+      "correct_final": 235,
+      "verified_error": 76,
+      "unusable": 26
+    },
+    "truncated": 22,
+    "if_all_truncations_correct_crossing": [
+      2990,
+      6131,
+      6169
+    ]
+  },
+  "input_sha256": {
+    "train.jsonl": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+    "gsm8k32-results/train_questions.csv": "2fbbe763fec874be0864a6cc8c028e14b555e7a6eae5bdd2a71a64c769d454ab",
+    "bank1-audit/raw.jsonl": "99fdeca691e55f5c72cb97d227c3cc0fca4a74f73525bf6e6f8e1141e5fb8e56",
+    "bank1-audit/review.psv": "ebf7154cc5bb3a2520df96c1ed567ac8b817842a72c1afeb513064b2355561e7",
+    "bank1-clean/decisions.psv": "51d3a6b0af9c94da867efba5b0753886452b26082bfd9a5ec4f9e16911d6be49",
+    "bank1-audit/answers.py": "691a635dd77113e9a78e8e1813a314d0334b1fbf85015413c2dca291c0e3381f",
+    "bank1-audit/audit.py": "06ed8a36ecc5f29a294e7f84ca86f2187431530857844bbc67a4427797349edc",
+    "run.py": "7100a97add90460e060d33db1ee8e9edeb9a22509a87fcf2199fd4ad26caa9c6",
+    "audit_test.py": "167d301542b32d54a92a253855c093651ebcd0a55790e0873487979787adc901",
+    "bank1-clean/clean.py": "58e1e85136fe57da2db412e5ff6e187ad764efd932fb9793e2763d5dd5eb81cd"
+  }
+}

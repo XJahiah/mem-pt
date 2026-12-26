@@ -1,0 +1,70 @@
+{
+  "model": "gpt-6.1-sol",
+  "effort": "medium",
+  "prompt_sha256": "25d1395182910516dd111f52aa6d2ee39377d36cd4fc4dd33770038c95356ba1",
+  "groups_sha256": "0226709e1ef6b754905729353e72d51a8e98eacae3a0eb7dfe15dd89481d67ad",
+  "memory_sha256": "b0dc14d52f000bdadb6a0cee8a1b93a6bca7c9df53df37eaa6a07a3983fb2787",
+  "group_count": 65,
+  "source_count": 76,
+  "unique_items": 325,
+  "kinds": {
+    "foundation": 65,
+    "repair": 65,
+    "contrast_a": 65,
+    "contrast_b": 65,
+    "transfer": 65
+  },
+  "shared_groups": 10,
+  "reused": "G15",
+  "new_groups": 64,
+  "revision_groups": [
+    "G404",
+    "G1452",
+    "G2990",
+    "G3615",
+    "G4876",
+    "G5289",
+    "G5718",
+    "G6427",
+    "G6714",
+    "G7304"
+  ],
+  "revised_items": 19,
+  "numeric_matches": 325,
+  "same_digit_sequence_different_answers": 65,
+  "normalized_matches": {
+    "train": 0,
+    "test": 0
+  },
+  "usage": {
+    "new_first_pass": {
+      "calls": 64,
+      "input_tokens": 132803,
+      "output_tokens": 137723,
+      "total_tokens": 270526
+    },
+    "targeted_revision": {
+      "calls": 10,
+      "input_tokens": 26887,
+      "output_tokens": 9373,
+      "total_tokens": 36260
+    },
+    "this_batch": {
+      "calls": 74,
+      "input_tokens": 159690,
+      "output_tokens": 147096,
+      "total_tokens": 306786
+    },
+    "with_previous_G15": {
+      "calls": 75,
+      "input_tokens": 161549,
+      "output_tokens": 149110,
+      "total_tokens": 310659
+    }
+  },
+  "files": {
+    "bank1-sft.jsonl": "06041c8fdc6ffc6e56702b9bb599400856a3a9126fa036f089a3dd1d5714697c",
+    "bank1-full.jsonl": "c032b92dc43cacf790468d76a17fdd18f312b500effcd2e35a776f79de3d3654",
+    "bank1-groups.jsonl": "49951b352bf57416d6a3374cff19272fd2b184dbff73197e1c1c8dd21a0ee27b"
+  }
+}

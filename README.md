@@ -4,24 +4,34 @@
 
 [VS Code 工作区](mem-pt.code-workspace) · [训练配置](configs/sft.yaml) · [教师提示词](prompts/) · [命令行入口](main.py)
 
+## 实验数据和模型
+
+[数据索引](artifacts/data/README.md) · [五组实验和权重](artifacts/experiments/README.md) · [逐题判分汇总](reports/experiments.csv) · [完整快照说明](artifacts/README.md)
+
+| 阶段 | 文件 | 内容 |
+|---|---|---|
+| 原题 | [训练集和测试集](artifacts/data/raw/) | 7,473 道训练题，1,319 道测试题 |
+| Rollout | [训练集](artifacts/data/rollouts/train/) · [测试集](artifacts/data/rollouts/test/) | 训练集每题 32 条，共 239,136 条回答 |
+| 清洗与 Memory | [Bank](artifacts/data/banks/) · [Memory](artifacts/data/memories/memory.jsonl) · [分组](artifacts/data/memories/groups.json) | 76 条 Memory，417 个题内错误模式，65 个教师分组 |
+| 合成与训练 | [合成题](artifacts/data/synthetic/) · [训练集配方](artifacts/data/sft/) | 325 道合成题，3 份训练集 |
+| 模型与日志 | [五组记录](artifacts/experiments/) · [各轮对照](artifacts/comparisons/) | 四次 LoRA SFT，每次归档两轮权重 |
+
 ## 从 GitHub 克隆后
 
-仓库只包含 3B 实验代码、配置模板、教师提示词、测试和文档。使用 Python 3.11 或更高版本即可离线检查命令行和运行不依赖实验数据的测试。
+使用 Python 3.11 或更高版本和 Git LFS。完整获取权重后，历史判分、清洗复核和离线测试不需要 GPU 或 API 密钥。
 
 ```bash
-python -B main.py --help
+git lfs install
+git clone https://github.com/XJahiah/mem-pt.git
+cd mem-pt
+git lfs pull
+git lfs fsck
+python -B main.py history
+python -B main.py verify --full
 python -B -m unittest discover -s tests -v
 ```
 
-训练集、模型权重、学生回答、教师输出、历史实验和旧版清洗快照均保留在原工作区。完整复现实验时需要以下本地文件。
-
-| 目录 | 所需内容 |
-|---|---|
-| `data/raw/` | GSM8K 的 `train.jsonl` 与 `test.jsonl`，每行包含 question 和 answer |
-| `data/rollouts/`、`data/cleaning/`、`data/banks/` | 采样分片、判分、人工复核记录与 Bank 划分 |
-| `data/memories/`、`data/synthetic/`、`data/sft/` | 已批准的 Memory、教师分组、合成题和三种 SFT 配方的校验快照 |
-| `archive/legacy-code/`、`archive/index/` | 重放旧版清洗政策所需的冻结脚本和历史文件摘要 |
-| `experiments/` | 五组实验的配置、训练记录、原始回答和适配器 |
+新克隆从 `artifacts/` 读取快照。原有工作区继续使用本机 `data/` 和 `experiments/`。后续训练和教师生成始终写入新的 `experiments/<名称>/`，历史权重保持不变。下载后的 [reports/index.html](reports/index.html) 可在浏览器中直接离线打开。
 
 首次配置集群时，复制 [configs/hpc.env.example](configs/hpc.env.example) 为 `configs/hpc.env`，填写自己的 Slurm 账号、环境路径和资源限制，并在 [configs/model.yaml](configs/model.yaml) 中核对底座路径与摘要。已有配置的工作区无需覆盖。教师 API 密钥通过 `OPENAI_API_KEY` 环境变量提供。
 
@@ -111,4 +121,4 @@ python -B main.py generate teacher_preview --select G15
 
 离线流程使用 Python 3.11 或更高版本。内置 YAML 文件使用 YAML 1.2 兼容的 JSON 写法，Python 标准库即可读取。自定义缩进式 YAML 需 PyYAML。HPC3 直接复用现有环境，无需重装。[依赖清单](requirements.txt) 记录 GPU 环境版本。登录节点可做离线复核，实际模型运行需要 GPU 节点。
 
-本次整理完成了历史重放、分词器核对和调度流程模拟。未新提交真实训练或评测，也未调用教师 API。配置中的 `~/mem-pt2/assets/base_model` 仅指原 Qwen 底座资产，训练和评测读取当前项目代码。
+快照来自已经完成的实验，打包过程没有重新训练或调用教师 API。配置中的 `~/mem-pt2/assets/base_model` 仅指原 Qwen 底座资产，训练和评测读取当前项目代码。

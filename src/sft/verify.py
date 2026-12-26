@@ -3,7 +3,7 @@
 import math
 import random
 from src.sft.prepare_dataset import build, SIZES, schedule
-from src.utils.io import DATA, CONFIG, config, lines, load, sha, run_dir, check, jsonl
+from src.utils.io import DATA, CONFIG, PORTABLE, config, lines, load, sha, run_dir, check, jsonl
 
 
 def verify():
@@ -36,6 +36,10 @@ def verify():
                 (name, i),
             )
         for e, h in enumerate(done["history"], 1):
+            if e < c["epochs"]:
+                adapter = rec / f"epoch-{e}" / "adapter_model.safetensors"
+                if PORTABLE or adapter.is_file():
+                    check(adapter.is_file() and sha(adapter) == h["sha256"], f"{name} epoch {e}: git lfs pull")
             rng = random.Random(c["seed"] + e - 1)
             check(
                 [r["uid"] for r in sorted(rows, key=lambda _: rng.random())]

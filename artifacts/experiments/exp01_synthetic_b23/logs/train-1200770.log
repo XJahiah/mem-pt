@@ -1,0 +1,117 @@
+Sat Dec 26 01:10:06 CST 2026
+ACD1-63
+name, memory.total [MiB], driver_version
+NVIDIA H100 80GB HBM3, 81559 MiB, 610.43.02
+49d0093740895c0745918f77262cd5aaaa9a83071883b562e01c0a66c18d6629  train_lora.py
+1144bba6d71adb5816128b5668da9d652004eccc2186aeec4bf3bba6a025db67  config.json
+132e0b608520d95f04830cb20d14883da28a6719c10baabbc3819228e1ee15a6  common.py
+df212bd5fed8b27eda4dcaa6e1d824f70b128673e5dad392ae398d5912a96234  exp1.jsonl
+d212f745892f721155654725cd8d3b972283768bfdc011f23e243c47140a3344  exp2.jsonl
+exp1 dataset 727 max_length 435 target_tokens 77827
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:04<00:04,  4.43s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:07<00:00,  3.63s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:07<00:00,  3.75s/it]
+Could not load bitsandbytes native library: /lib64/libc.so.6: version `GLIBC_2.34' not found (required by /share/anaconda3/envs/video_dit/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "/share/anaconda3/envs/video_dit/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+          ^^^^^^^^^^^^^^^^^^^^
+  File "/share/anaconda3/envs/video_dit/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/share/anaconda3/envs/vllm/lib/python3.12/ctypes/__init__.py", line 460, in LoadLibrary
+    return self._dlltype(name)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/share/anaconda3/envs/vllm/lib/python3.12/ctypes/__init__.py", line 379, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: /lib64/libc.so.6: version `GLIBC_2.34' not found (required by /share/anaconda3/envs/video_dit/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+trainable params: 29,933,568 || all params: 3,115,872,256 || trainable%: 0.9607
+exp1 steps 92 warmup 5 init 1c99299ad693fe73e137711abf98238ae6b98b760873d4554b01806773c99fb9
+{"experiment": "exp1", "epoch": 1, "step": 1, "total": 92, "examples": 16, "tokens": 1674, "loss": 1.0925831128192205, "epoch_mean": 1.0925831128192205, "lr": 0.0, "grad_norm": 3.0308547019958496, "seconds": 3.88, "peak_GiB": 9.12}
+{"experiment": "exp1", "epoch": 1, "step": 2, "total": 92, "examples": 16, "tokens": 1853, "loss": 1.0225032306142068, "epoch_mean": 1.055764847515594, "lr": 2e-05, "grad_norm": 2.1943089962005615, "seconds": 5.32, "peak_GiB": 9.12}
+{"experiment": "exp1", "epoch": 1, "step": 5, "total": 92, "examples": 16, "tokens": 1969, "loss": 0.768411166538376, "epoch_mean": 0.9688450139770844, "lr": 8e-05, "grad_norm": 1.6527817249298096, "seconds": 8.99, "peak_GiB": 9.46}
+{"experiment": "exp1", "epoch": 1, "step": 10, "total": 92, "examples": 16, "tokens": 1706, "loss": 0.7098136803469373, "epoch_mean": 0.8255883934489472, "lr": 9.947932582778188e-05, "grad_norm": 0.42374885082244873, "seconds": 15.05, "peak_GiB": 9.46}
+{"experiment": "exp1", "epoch": 1, "step": 15, "total": 92, "examples": 16, "tokens": 2119, "loss": 0.6368676654118983, "epoch_mean": 0.7704829056964035, "lr": 9.738265855914013e-05, "grad_norm": 0.5104548335075378, "seconds": 21.05, "peak_GiB": 9.46}
+{"experiment": "exp1", "epoch": 1, "step": 20, "total": 92, "examples": 16, "tokens": 1700, "loss": 0.6930642520680147, "epoch_mean": 0.7368984145816126, "lr": 9.374556627090749e-05, "grad_norm": 0.6500044465065002, "seconds": 26.94, "peak_GiB": 9.46}
+{"experiment": "exp1", "epoch": 1, "step": 25, "total": 92, "examples": 16, "tokens": 1938, "loss": 0.6500189971136481, "epoch_mean": 0.7080448663925246, "lr": 8.868629196864182e-05, "grad_norm": 0.4815452992916107, "seconds": 32.96, "peak_GiB": 9.53}
+{"experiment": "exp1", "epoch": 1, "step": 30, "total": 92, "examples": 16, "tokens": 1794, "loss": 0.5220638347442865, "epoch_mean": 0.687788528361038, "lr": 8.236931423909138e-05, "grad_norm": 0.43728339672088623, "seconds": 38.74, "peak_GiB": 9.53}
+{"experiment": "exp1", "epoch": 1, "step": 35, "total": 92, "examples": 16, "tokens": 1724, "loss": 0.5199160122262906, "epoch_mean": 0.6715508537519347, "lr": 7.500000000000001e-05, "grad_norm": 0.6718035936355591, "seconds": 44.72, "peak_GiB": 9.53}
+{"experiment": "exp1", "epoch": 1, "step": 40, "total": 92, "examples": 16, "tokens": 1551, "loss": 0.8148324795494842, "epoch_mean": 0.667766721459365, "lr": 6.681792795750875e-05, "grad_norm": 0.5413913130760193, "seconds": 50.61, "peak_GiB": 9.53}
+{"experiment": "exp1", "epoch": 1, "step": 45, "total": 92, "examples": 16, "tokens": 1676, "loss": 0.6149095339536098, "epoch_mean": 0.6696992464160224, "lr": 5.808909982763825e-05, "grad_norm": 0.5189499855041504, "seconds": 56.53, "peak_GiB": 9.53}
+{"experiment": "exp1", "epoch": 1, "step": 46, "total": 92, "examples": 7, "tokens": 665, "loss": 0.6057068330004699, "epoch_mean": 0.669152457320704, "lr": 5.6302485561014475e-05, "grad_norm": 1.286523699760437, "seconds": 57.11, "peak_GiB": 9.53}
+exp1 saved ~/gsm8k32/sft-lora-r16-1226/exp1/epoch-1 {'epoch': 1, 'steps': 46, 'loss': 0.669152457320704, 'sha256': '9287674f602824367ae337258e79d4f3c2913252e25e196dcf17b3cd0fc220c2', 'tokens': 77827}
+{"experiment": "exp1", "epoch": 2, "step": 50, "total": 92, "examples": 16, "tokens": 2009, "loss": 0.5346770830092707, "epoch_mean": 0.5331658909463475, "lr": 4.909729253747197e-05, "grad_norm": 0.4587881565093994, "seconds": 62.09, "peak_GiB": 9.57}
+{"experiment": "exp1", "epoch": 2, "step": 55, "total": 92, "examples": 16, "tokens": 1615, "loss": 0.6605527706559597, "epoch_mean": 0.5398006535646639, "lr": 4.0134832548680006e-05, "grad_norm": 0.5463845133781433, "seconds": 67.95, "peak_GiB": 9.57}
+{"experiment": "exp1", "epoch": 2, "step": 60, "total": 92, "examples": 16, "tokens": 2047, "loss": 0.4703073357161395, "epoch_mean": 0.5277358529531411, "lr": 3.149309223300428e-05, "grad_norm": 0.5801817178726196, "seconds": 73.65, "peak_GiB": 9.57}
+{"experiment": "exp1", "epoch": 2, "step": 65, "total": 92, "examples": 16, "tokens": 2096, "loss": 0.4014807839430016, "epoch_mean": 0.509350000441557, "lr": 2.3453017265505673e-05, "grad_norm": 0.4986262023448944, "seconds": 79.47, "peak_GiB": 9.57}
+{"experiment": "exp1", "epoch": 2, "step": 70, "total": 92, "examples": 16, "tokens": 1761, "loss": 0.49757266545552953, "epoch_mean": 0.5128603797458724, "lr": 1.6275992992974308e-05, "grad_norm": 0.5899288058280945, "seconds": 85.31, "peak_GiB": 9.57}
+{"experiment": "exp1", "epoch": 2, "step": 75, "total": 92, "examples": 16, "tokens": 1607, "loss": 0.5008243734078446, "epoch_mean": 0.5130836669539172, "lr": 1.0195346714717813e-05, "grad_norm": 0.5951636433601379, "seconds": 91.1, "peak_GiB": 9.57}
+{"experiment": "exp1", "epoch": 2, "step": 80, "total": 92, "examples": 16, "tokens": 1474, "loss": 0.5823636721400102, "epoch_mean": 0.521127198483044, "lr": 5.408762139230888e-06, "grad_norm": 0.7730811834335327, "seconds": 97.01, "peak_GiB": 9.57}
+{"experiment": "exp1", "epoch": 2, "step": 85, "total": 92, "examples": 16, "tokens": 1936, "loss": 0.5118100189965619, "epoch_mean": 0.5174835920103615, "lr": 2.0718526251279346e-06, "grad_norm": 0.49109014868736267, "seconds": 102.65, "peak_GiB": 9.57}
+{"experiment": "exp1", "epoch": 2, "step": 90, "total": 92, "examples": 16, "tokens": 1674, "loss": 0.4682729486353793, "epoch_mean": 0.5182480389619701, "lr": 2.9310214228202013e-07, "grad_norm": 0.659713089466095, "seconds": 108.53, "peak_GiB": 9.57}
+{"experiment": "exp1", "epoch": 2, "step": 92, "total": 92, "examples": 7, "tokens": 629, "loss": 0.4383777321237828, "epoch_mean": 0.5178192717834157, "lr": 3.259523051615254e-08, "grad_norm": 1.0697343349456787, "seconds": 110.23, "peak_GiB": 9.57}
+exp1 saved ~/gsm8k32/sft-lora-r16-1226/exp1/epoch-2 {'epoch': 2, 'steps': 92, 'loss': 0.5178192717834157, 'sha256': '72959f7f323a3fc5a5ca0ac1120eab65abf5a6015466d376962bc9ba0876c73d', 'tokens': 77827}
+exp2 dataset 803 max_length 455 target_tokens 87685
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 31.92it/s]
+Could not load bitsandbytes native library: /lib64/libc.so.6: version `GLIBC_2.34' not found (required by /share/anaconda3/envs/video_dit/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "/share/anaconda3/envs/video_dit/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+          ^^^^^^^^^^^^^^^^^^^^
+  File "/share/anaconda3/envs/video_dit/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/share/anaconda3/envs/vllm/lib/python3.12/ctypes/__init__.py", line 460, in LoadLibrary
+    return self._dlltype(name)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/share/anaconda3/envs/vllm/lib/python3.12/ctypes/__init__.py", line 379, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: /lib64/libc.so.6: version `GLIBC_2.34' not found (required by /share/anaconda3/envs/video_dit/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+trainable params: 29,933,568 || all params: 3,115,872,256 || trainable%: 0.9607
+exp2 steps 102 warmup 6 init 1c99299ad693fe73e137711abf98238ae6b98b760873d4554b01806773c99fb9
+{"experiment": "exp2", "epoch": 1, "step": 1, "total": 102, "examples": 16, "tokens": 1674, "loss": 1.0925831128192205, "epoch_mean": 1.0925831128192205, "lr": 0.0, "grad_norm": 3.0308547019958496, "seconds": 2.19, "peak_GiB": 9.12}
+{"experiment": "exp2", "epoch": 1, "step": 2, "total": 102, "examples": 16, "tokens": 1834, "loss": 1.0152919357449564, "epoch_mean": 1.0521748976669398, "lr": 1.6666666666666667e-05, "grad_norm": 2.208045721054077, "seconds": 3.73, "peak_GiB": 9.12}
+{"experiment": "exp2", "epoch": 1, "step": 5, "total": 102, "examples": 16, "tokens": 2044, "loss": 0.84365343067744, "epoch_mean": 0.9780993669795791, "lr": 6.666666666666667e-05, "grad_norm": 1.8866117000579834, "seconds": 7.52, "peak_GiB": 9.46}
+{"experiment": "exp2", "epoch": 1, "step": 10, "total": 102, "examples": 16, "tokens": 1902, "loss": 0.6853529231154706, "epoch_mean": 0.8272110517359087, "lr": 9.975923633360985e-05, "grad_norm": 0.48754194378852844, "seconds": 13.58, "peak_GiB": 9.46}
+{"experiment": "exp2", "epoch": 1, "step": 15, "total": 102, "examples": 16, "tokens": 1941, "loss": 0.5889998862941138, "epoch_mean": 0.7679602524182865, "lr": 9.829629131445342e-05, "grad_norm": 0.5290995836257935, "seconds": 19.61, "peak_GiB": 9.46}
+{"experiment": "exp2", "epoch": 1, "step": 20, "total": 102, "examples": 16, "tokens": 1660, "loss": 0.6277868064053087, "epoch_mean": 0.7341291671957159, "lr": 9.554319124605879e-05, "grad_norm": 0.5976480841636658, "seconds": 25.36, "peak_GiB": 9.46}
+{"experiment": "exp2", "epoch": 1, "step": 25, "total": 102, "examples": 16, "tokens": 1763, "loss": 0.5525855780053531, "epoch_mean": 0.708640134561933, "lr": 9.157348061512727e-05, "grad_norm": 0.5060549974441528, "seconds": 31.14, "peak_GiB": 9.53}
+{"experiment": "exp2", "epoch": 1, "step": 30, "total": 102, "examples": 16, "tokens": 1669, "loss": 0.5865882612974648, "epoch_mean": 0.6898438943259211, "lr": 8.649320363489179e-05, "grad_norm": 0.5012221336364746, "seconds": 36.77, "peak_GiB": 9.53}
+{"experiment": "exp2", "epoch": 1, "step": 35, "total": 102, "examples": 16, "tokens": 2047, "loss": 0.6012531796722338, "epoch_mean": 0.6689988902798378, "lr": 8.043807145043604e-05, "grad_norm": 0.5465871691703796, "seconds": 42.5, "peak_GiB": 9.72}
+{"experiment": "exp2", "epoch": 1, "step": 40, "total": 102, "examples": 16, "tokens": 1658, "loss": 0.6809571637750679, "epoch_mean": 0.6620128151723809, "lr": 7.35698368412999e-05, "grad_norm": 0.6194383502006531, "seconds": 48.07, "peak_GiB": 9.72}
+{"experiment": "exp2", "epoch": 1, "step": 45, "total": 102, "examples": 16, "tokens": 1384, "loss": 0.7555270332821532, "epoch_mean": 0.659068331852228, "lr": 6.607197326515808e-05, "grad_norm": 0.5599134564399719, "seconds": 53.82, "peak_GiB": 9.72}
+{"experiment": "exp2", "epoch": 1, "step": 50, "total": 102, "examples": 16, "tokens": 1699, "loss": 0.6086831005830635, "epoch_mean": 0.6567812447199247, "lr": 5.814477366972945e-05, "grad_norm": 0.4819163680076599, "seconds": 59.41, "peak_GiB": 9.72}
+{"experiment": "exp2", "epoch": 1, "step": 51, "total": 102, "examples": 3, "tokens": 295, "loss": 0.4006959818177304, "epoch_mean": 0.6559196931141067, "lr": 5.6526309611002594e-05, "grad_norm": 2.6892013549804688, "seconds": 59.81, "peak_GiB": 9.72}
+exp2 saved ~/gsm8k32/sft-lora-r16-1226/exp2/epoch-1 {'epoch': 1, 'steps': 51, 'loss': 0.6559196931141067, 'sha256': '18fcf6a19987741a606ddc84117346b6b4bce26cbb72651188a6789a4bde6cad', 'tokens': 87685}
+{"experiment": "exp2", "epoch": 2, "step": 55, "total": 102, "examples": 16, "tokens": 2101, "loss": 0.5206783971918134, "epoch_mean": 0.5202205707500507, "lr": 5e-05, "grad_norm": 0.4506639838218689, "seconds": 64.86, "peak_GiB": 9.72}
+{"experiment": "exp2", "epoch": 2, "step": 60, "total": 102, "examples": 16, "tokens": 1563, "loss": 0.47323696260946496, "epoch_mean": 0.5138421884027947, "lr": 4.185522633027057e-05, "grad_norm": 0.6851234436035156, "seconds": 70.52, "peak_GiB": 9.72}
+{"experiment": "exp2", "epoch": 2, "step": 65, "total": 102, "examples": 16, "tokens": 1988, "loss": 0.5083942374952842, "epoch_mean": 0.5194142399971199, "lr": 3.392802673484193e-05, "grad_norm": 0.5675410628318787, "seconds": 76.19, "peak_GiB": 9.72}
+{"experiment": "exp2", "epoch": 2, "step": 70, "total": 102, "examples": 16, "tokens": 1910, "loss": 0.47905286219731674, "epoch_mean": 0.5089583368428385, "lr": 2.6430163158700115e-05, "grad_norm": 0.5652992725372314, "seconds": 81.95, "peak_GiB": 9.72}
+{"experiment": "exp2", "epoch": 2, "step": 75, "total": 102, "examples": 16, "tokens": 1655, "loss": 0.47334456429380667, "epoch_mean": 0.503835847480403, "lr": 1.9561928549563968e-05, "grad_norm": 0.5882202386856079, "seconds": 87.73, "peak_GiB": 9.72}
+{"experiment": "exp2", "epoch": 2, "step": 80, "total": 102, "examples": 16, "tokens": 1665, "loss": 0.46298164619697824, "epoch_mean": 0.5027754769009709, "lr": 1.3506796365108232e-05, "grad_norm": 0.6480675935745239, "seconds": 93.37, "peak_GiB": 9.72}
+{"experiment": "exp2", "epoch": 2, "step": 85, "total": 102, "examples": 16, "tokens": 1818, "loss": 0.5675858601485149, "epoch_mean": 0.5105200110203716, "lr": 8.426519384872733e-06, "grad_norm": 0.550452709197998, "seconds": 99.17, "peak_GiB": 9.72}
+{"experiment": "exp2", "epoch": 2, "step": 90, "total": 102, "examples": 16, "tokens": 1534, "loss": 0.5416529529874918, "epoch_mean": 0.5115618002766195, "lr": 4.456808753941205e-06, "grad_norm": 0.6607609987258911, "seconds": 104.91, "peak_GiB": 9.72}
+{"experiment": "exp2", "epoch": 2, "step": 95, "total": 102, "examples": 16, "tokens": 1646, "loss": 0.6084443436503265, "epoch_mean": 0.5113799417343072, "lr": 1.70370868554659e-06, "grad_norm": 0.5678478479385376, "seconds": 110.62, "peak_GiB": 9.72}
+{"experiment": "exp2", "epoch": 2, "step": 100, "total": 102, "examples": 16, "tokens": 1997, "loss": 0.44233822046546384, "epoch_mean": 0.508918419732462, "lr": 2.407636663901591e-07, "grad_norm": 0.5986913442611694, "seconds": 116.24, "peak_GiB": 9.72}
+{"experiment": "exp2", "epoch": 2, "step": 102, "total": 102, "examples": 3, "tokens": 270, "loss": 0.2969573974609375, "epoch_mean": 0.5081296527603915, "lr": 2.6770626181715773e-08, "grad_norm": 1.4808694124221802, "seconds": 117.58, "peak_GiB": 9.72}
+exp2 saved ~/gsm8k32/sft-lora-r16-1226/exp2/epoch-2 {'epoch': 2, 'steps': 102, 'loss': 0.5081296527603915, 'sha256': 'c9c232257747ec19bf003f8cfa856faad04f85114538ba196f7d296d4f1ab5ae', 'tokens': 87685}
+Sat Dec 26 01:14:56 CST 2026
+BOTH_TRAINED

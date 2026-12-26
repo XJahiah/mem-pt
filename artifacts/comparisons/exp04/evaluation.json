@@ -1,0 +1,24 @@
+{
+  "base": {
+    "n": 1319,
+    "correct": 1129,
+    "accuracy": 0.8559514783927218,
+    "original_hits": 940,
+    "missing": 5,
+    "truncated": 2
+  },
+  "full": {
+    "n": 1319,
+    "correct": 918,
+    "accuracy": 0.6959818043972706,
+    "original_hits": 918,
+    "missing": 10,
+    "truncated": 4,
+    "adapter": "1b7ff7cb87010e46f59faa3b95d46d08261dcd08622520e42e9f8e98ad04ef9d",
+    "epoch": 2,
+    "greedy": true,
+    "job": "1203863",
+    "gains": 55,
+    "losses": 266
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "model": "Qwen2.5-3B-Instruct",
+  "source": {
+    "split": "train",
+    "raw_bank2": 205,
+    "raw_bank3": 379,
+    "from_bank1": [
+      5521
+    ],
+    "questions": 585,
+    "n": 32,
+    "answers": 18720
+  },
+  "auxiliary_qwen_review": {
+    "job": 1200276,
+    "finish": {
+      "stop": 559,
+      "length": 26
+    },
+    "used_as_label": false
+  },
+  "movement": {
+    "2": {
+      "input": 205,
+      "wrong_gold": 5,
+      "ambiguous": 55,
+      "reference_steps": 2,
+      "sign_only": 0,
+      "to_bank2": 132,
+      "to_bank3": 5,
+      "to_bank4": 6
+    },
+    "3": {
+      "input": 380,
+      "wrong_gold": 6,
+      "ambiguous": 76,
+      "reference_steps": 8,
+      "sign_only": 1,
+      "to_bank2": 0,
+      "to_bank3": 265,
+      "to_bank4": 24
+    }
+  },
+  "counts": {
+    "hold": 142,
+    "retain": 397,
+    "rescore": 35,
+    "drop": 11
+  },
+  "eligible": 432,
+  "reference_equations_checked": 1667,
+  "banks": {
+    "2": 132,
+    "3": 270,
+    "4": 30
+  },
+  "bank23": 402,
+  "score_changes": {
+    "questions": 80,
+    "outputs": 290,
+    "new_hits": 290,
+    "lost_hits": 0
+  },
+  "retained_statuses": {
+    "correct_final": 6984,
+    "other_wrong_final": 5398,
+    "review_example": 402,
+    "unusable": 80
+  },
+  "truncation_sensitive_ids": [
+    217,
+    2269,
+    2599,
+    3162
+  ],
+  "distinct_questions_after_text_normalization": 803,
+  "planned_counts_only": {
+    "synthetic": 325,
+    "bank1": 76,
+    "experiment1": 727,
+    "experiment2": 803
+  },
+  "input_sha256": {
+    "train.jsonl": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+    "gsm8k32-results/train_questions.csv": "2fbbe763fec874be0864a6cc8c028e14b555e7a6eae5bdd2a71a64c769d454ab",
+    "bank1-audit/raw.jsonl": "99fdeca691e55f5c72cb97d227c3cc0fca4a74f73525bf6e6f8e1141e5fb8e56",
+    "bank1-clean/banks/bank1.jsonl": "839b2c138f758ec0fe039c0da545c8f56c39bfd512259c797bb4bfc67d89105f",
+    "bank1-clean/banks/bank3.jsonl": "d705b4945dda3e6696aa3c57669087cdd5f0e81552e4ff9cc40be135532cf6cb",
+    "bank1-clean/summary.json": "d7eb0901a6937e02da88efd90e87b66f2196c4c1e70eb19aa93c1e365895f48c",
+    "bank1-sft-design/v2/sol-generation/bank1-sft.jsonl": "06041c8fdc6ffc6e56702b9bb599400856a3a9126fa036f089a3dd1d5714697c",
+    "bank23-clean/decisions.txt": "a51abb9f490b907f4ad6658d0cacc0d4342f52bc8ea8878baa77fa3f28496d63",
+    "bank23-clean/raw.jsonl": "4922f9306fd5cbb8bfa831d2db03998add7a7a72fcb702d5298c0302dc5934fd",
+    "bank23-clean/review_info.json": "ddf748cbf129373d5a23a5f8f4e46c5431249e43c63a4c23dac90397f6697c25",
+    "bank23-clean/qwen_flags.jsonl": "740a580243e5f31f2c98a27b01774edd8e52661cd2c0e828429a56d393c0928f",
+    "bank23-clean/source.py": "b06b862a92480685e5d9987e1daa18e2aae12bb4d1f1a2f388da04ca8b7af8d8",
+    "bank23-clean/checks.py": "cc22a7a59a78dbcc57dd39bcc71d86b8a653ee63ebc7cfba0198028b425dedc9",
+    "bank23-clean/normalize.py": "8c90f24e5c1509095b908918284396256dd3033622633743a88a7153a5425ade",
+    "bank23-clean/clean.py": "b4708932533d2ba240d801fe123cae59b0f3c5525dc60ce1769da032f2c449b7"
+  }
+}

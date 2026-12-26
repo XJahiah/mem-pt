@@ -1,6 +1,6 @@
 """Entry point for offline checks on Windows and Linux."""
 
-from src.utils.io import ROOT, CONFIG, DATA, check, load, sha
+from src.utils.io import ROOT, PORTABLE, SNAPSHOT, check, load, sha
 from src.cleaning import audit, clean, verify as banks
 from src.memory import verify as teacher
 from src.sft import verify as sft
@@ -11,7 +11,9 @@ def preserved():
     index = ROOT / "archive/index"
     local = index / "local-original.json"
     hpc = index / "hpc3-original.sha256"
-    if local.is_file():
+    if PORTABLE:
+        expected = load(SNAPSHOT / "manifest.json")["files"]
+    elif local.is_file():
         expected = load(local)
     elif hpc.is_file():
         expected = {
@@ -24,6 +26,8 @@ def preserved():
     else:
         raise FileNotFoundError("No original inventory on this machine")
     for name, digest in expected.items():
+        if PORTABLE:
+            check((ROOT / name).resolve().is_relative_to(ROOT), "Invalid snapshot path")
         check(sha(ROOT / name) == digest, name)
     return len(expected)
 
@@ -39,7 +43,7 @@ def verify(full=False):
         result["rollouts"] = audit.audit()
         result["original_files"] = preserved()
         shared = ROOT / "archive/index/history-shared.json"
-        if shared.exists():
+        if not PORTABLE and shared.exists():
             for path, digest in load(shared).items():
                 check(sha(ROOT / path) == digest, path)
     return result

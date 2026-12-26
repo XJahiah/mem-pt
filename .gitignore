@@ -1,5 +1,5 @@
-# Publish only the maintained 3B code, templates and documentation.
-# Historical working directories, datasets, runs, caches and lwtl stay local.
+# Only the maintained code and the reviewed 3B snapshot are published.
+# Do not stage the original workspace, private HPC profile or unrelated lwtl.
 /*
 !/.gitignore
 !/.gitattributes
@@ -53,3 +53,51 @@ __pycache__/
 *.pt
 *.log
 *.zip
+
+# Portable copies retain historical checksums. Do not add unrelated runs.
+!/artifacts/
+/artifacts/**
+!/artifacts/**/
+!/artifacts/**/*.md
+!/artifacts/**/*.json
+!/artifacts/**/*.jsonl
+!/artifacts/**/*.csv
+!/artifacts/**/*.yaml
+!/artifacts/**/*.psv
+!/artifacts/**/*.txt
+!/artifacts/**/*.html
+!/artifacts/**/*.xlsx
+!/artifacts/**/*.id
+!/artifacts/**/*.log
+!/artifacts/**/adapter_model.safetensors
+!/artifacts/manifest.json
+!/reports/
+/reports/*
+!/reports/index.html
+!/reports/metrics.json
+!/reports/experiments.csv
+!/archive/
+/archive/*
+!/archive/legacy-code/
+/archive/legacy-code/**
+!/archive/legacy-code/run.py
+!/archive/legacy-code/audit_test.py
+!/archive/legacy-code/bank1-audit/
+!/archive/legacy-code/bank1-audit/audit.py
+!/archive/legacy-code/bank1-audit/answers.py
+!/archive/legacy-code/bank1-clean/
+!/archive/legacy-code/bank1-clean/clean.py
+!/archive/legacy-code/bank23-clean/
+!/archive/legacy-code/bank23-clean/clean.py
+!/archive/legacy-code/bank23-clean/checks.py
+!/archive/legacy-code/bank23-clean/normalize.py
+!/archive/legacy-code/bank23-clean/source.py
+/artifacts/**/.env*
+/artifacts/**/*.env
+/artifacts/**/*.key
+/artifacts/**/*.pem
+/artifacts/**/*.pfx
+/artifacts/**/*.part
+/artifacts/**/*.pt
+/artifacts/**/__pycache__/
+/artifacts/**/credentials*

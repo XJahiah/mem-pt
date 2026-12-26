@@ -1,0 +1,15 @@
+{
+  "group_id": "G3615",
+  "items": [
+    {
+      "kind": "transfer",
+      "question": "A greenhouse recorded water use for six irrigation pumps over a 5-day period. Its log shows:\nAll six pumps combined: 3,600 liters\nExperimental pump: 1,100 liters\nThe five regular pumps will maintain their combined average daily water use for the next 3 days. What will be the average total water use, in liters, per regular pump over those next 3 days?",
+      "answer": "The five regular pumps used 3,600 − 1,100 = 2,500 liters during the recorded 5 days.\nTheir combined daily average was 2,500 ÷ 5 = 500 liters.\nOnly these five pumps are stated to maintain their average, so their combined use over the next 3 days will be 500 × 3 = 1,500 liters.\nThe average total per regular pump will be 1,500 ÷ 5 = 300 liters. No prediction for the experimental pump is needed.\n#### 300",
+      "covers": [
+        3615
+      ],
+      "audit": "保留温室水泵情境与记录条目形式，仅对指定的五台常规泵延续历史均值。正确结果：(3600−1100)÷5÷5×3=300升；复核：300×5=1500，1500÷3=500升/天。误用六台泵均值会得到3600÷5÷6×3=360升，与正解300升不同。实验泵历史日均为220升，常规泵每台历史日均为100升；改变实验泵未来用水量不影响正解。"
+    }
+  ],
+  "issue": ""
+}

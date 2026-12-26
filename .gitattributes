@@ -11,3 +11,8 @@
 *.txt text eol=lf
 .gitignore text eol=lf
 .gitattributes text eol=lf
+# Preserve byte-level evidence, including the original Windows CSV/JSONL newlines.
+artifacts/** -text
+archive/legacy-code/** -text
+reports/** -text
+artifacts/**/adapter_model.safetensors filter=lfs diff=lfs merge=lfs -text

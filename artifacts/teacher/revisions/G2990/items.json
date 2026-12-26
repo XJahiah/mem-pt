@@ -1,0 +1,24 @@
+{
+  "group_id": "G2990",
+  "items": [
+    {
+      "kind": "contrast_a",
+      "question": "A reading room lends out 5 books. A delivery later brings back all 5 borrowed books together with 10 donated books. The donated books equal one-third of the number of books the reading room owned before the loan. There are no other changes to its stock. How many books does the reading room have after the delivery?",
+      "answer": "The donated books are the 10 new books, and these equal one-third of the original stock.\nOriginal stock = 10 × 3 = 30 books.\nThe returned books restore books already owned; only the donated books increase the original stock.\nFinal stock = 30 - 5 + 5 + 10 = 40 books.\nCheck: 30 ÷ 3 = 10, and 40 - 10 = 30.\n#### 40",
+      "covers": [
+        2990
+      ],
+      "audit": "变化短语为“The donated books”，与B仅有定语donated/delivered不同，变化短语无数字；其余题干及标点完全一致，全部数字和数量词的顺序一致。比例主语仅指捐赠书，关键式：原有=10×3=30，最终=30−5+5+10=40。独立验算：40−10=30，30÷3=10；借出后30−5=25，交付5+10=15，25+15=40。若误用B的处理，将全部交付书作为三分之一，则得(5+10)×3+10=55，不等于40。"
+    },
+    {
+      "kind": "contrast_b",
+      "question": "A reading room lends out 5 books. A delivery later brings back all 5 borrowed books together with 10 donated books. The delivered books equal one-third of the number of books the reading room owned before the loan. There are no other changes to its stock. How many books does the reading room have after the delivery?",
+      "answer": "The delivered books include both the returned books and the donated books.\nDelivered books = 5 + 10 = 15 books.\nThese delivered books equal one-third of the original stock, so original stock = 15 × 3 = 45 books.\nThe returned books restore books already owned; only the donated books increase the original stock.\nFinal stock = 45 - 5 + 5 + 10 = 55 books.\nCheck: 45 ÷ 3 = 15, and 55 - 10 = 45.\n#### 55",
+      "covers": [
+        2990
+      ],
+      "audit": "变化短语为“The delivered books”，与A仅有定语delivered/donated不同，变化短语无数字；其余题干及标点完全一致，全部数字和数量词的顺序一致。比例主语指交付的全部书，关键式：交付=5+10=15，原有=15×3=45，最终=45−5+5+10=55。独立验算：55−10=45，45÷3=15=5+10；借出后45−5=40，40+15=55。若误用A的处理，仅将捐赠书作为三分之一，则得10×3+10=40，不等于55。"
+    }
+  ],
+  "issue": ""
+}

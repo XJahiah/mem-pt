@@ -1,0 +1,14 @@
+{
+  "n": 1319,
+  "correct": 898,
+  "accuracy": 0.6808188021228203,
+  "original_hits": 898,
+  "missing": 5,
+  "truncated": 4,
+  "adapter": "c9c232257747ec19bf003f8cfa856faad04f85114538ba196f7d296d4f1ab5ae",
+  "epoch": 2,
+  "greedy": true,
+  "job": "1200799",
+  "gains": 48,
+  "losses": 279
+}

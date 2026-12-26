@@ -1,0 +1,65 @@
+{"group_id":"G15","condition_a":"not","condition_b":"already","answer_a":"900","answer_b":"1080"}
+{"group_id":"G118","condition_a":"before","condition_b":"after","answer_a":"26","answer_b":"23"}
+{"group_id":"G214","condition_a":"will occur in 4 months.","condition_b":"occurred 4 months ago.","answer_a":"20","answer_b":"28"}
+{"group_id":"G338","condition_a":"roadside marker","condition_b":"depot","answer_a":"10","answer_b":"18"}
+{"group_id":"G362","condition_a":"fruit alone.","condition_b":"loaded crate.","answer_a":"27","answer_b":"24"}
+{"group_id":"G404","condition_a":"scheduled throughout the annual planning","condition_b":"restricted to the shipping","answer_a":"840","answer_b":"200"}
+{"group_id":"G587","condition_a":"red beads is four times the number of blue","condition_b":"blue beads is four times the number of red","answer_a":"9","answer_b":"144"}
+{"group_id":"G604","condition_a":"at a family celebration in December.","condition_b":"on that cousin's birthday.","answer_a":"8","answer_b":"4"}
+{"group_id":"G668","condition_a":"allowed.","condition_b":"forbidden.","answer_a":"18","answer_b":"8"}
+{"group_id":"G997","condition_a":"only the booths.","condition_b":"the booths and helpers together.","answer_a":"6","answer_b":"5"}
+{"group_id":"G1363","condition_a":"before","condition_b":"after","answer_a":"180","answer_b":"220"}
+{"group_id":"G1452","condition_a":"before","condition_b":"after","answer_a":"40","answer_b":"80"}
+{"group_id":"G1540","condition_a":"delivered to","condition_b":"shipped out of","answer_a":"1455502","answer_b":"144498"}
+{"group_id":"G1570","condition_a":"puts into the drawer.","condition_b":"keeps in a separate box.","answer_a":"30","answer_b":"54"}
+{"group_id":"G1650","condition_a":"before","condition_b":"after","answer_a":"24","answer_b":"16"}
+{"group_id":"G1692","condition_a":"departs Central Station 6 minutes after arriving there.","condition_b":"arrives at Hill Park 6 minutes after departing Central Station.","answer_a":"22","answer_b":"16"}
+{"group_id":"G1820","condition_a":"4 full cartons.","condition_b":"full cartons holding 4 jars each.","answer_a":"2","answer_b":"3"}
+{"group_id":"G1992","condition_a":"They watch 32 films altogether.","condition_b":"Owen chooses 32 of the films they watch.","answer_a":"480","answer_b":"1920"}
+{"group_id":"G2000","condition_a":"all the money she has saved.","condition_b":"only the money earned from sweeping driveways.","answer_a":"16","answer_b":"14"}
+{"group_id":"G2085","condition_a":"receives a camera case priced at $24.","condition_b":"trades in a camera case for an additional $24 in credit.","answer_a":"160","answer_b":"208"}
+{"group_id":"G2316","condition_a":"made before her three-day production schedule began.","condition_b":"included in her first day's production.","answer_a":"40","answer_b":"36"}
+{"group_id":"G2401","condition_a":"departure.","condition_b":"speed change.","answer_a":"24","answer_b":"12"}
+{"group_id":"G2551","condition_a":"total collected since fundraising began","condition_b":"amount collected during the sale","answer_a":"8","answer_b":"40"}
+{"group_id":"G2674","condition_a":"all the spoons lost during both outings.","condition_b":"only the spoons lost during the second outing.","answer_a":"17","answer_b":"13"}
+{"group_id":"G2990","condition_a":"donated","condition_b":"delivered","answer_a":"40","answer_b":"55"}
+{"group_id":"G3316","condition_a":"split the counters equally.","condition_b":"each take back the counters they contributed.","answer_a":"28","answer_b":"40"}
+{"group_id":"G3433","condition_a":"total time from the project's start","condition_b":"remaining time from now","answer_a":"8","answer_b":"12"}
+{"group_id":"G3445","condition_a":"in addition to","condition_b":"including","answer_a":"28","answer_b":"19"}
+{"group_id":"G3515","condition_a":"share one pair","condition_b":"have separate pairs","answer_a":"42","answer_b":"24"}
+{"group_id":"G3574","condition_a":"both a star and","condition_b":"neither a star nor","answer_a":"144","answer_b":"60"}
+{"group_id":"G3615","condition_a":"the other four","condition_b":"all five","answer_a":"4","answer_b":"5"}
+{"group_id":"G3645","condition_a":"depot.","condition_b":"garden.","answer_a":"64","answer_b":"56"}
+{"group_id":"G3756","condition_a":"nonnegative difference between the two token counts.","condition_b":"signed result of subtracting the blue token count from the red token count.","answer_a":"64","answer_b":"26"}
+{"group_id":"G4167","condition_a":"final","condition_b":"original","answer_a":"40","answer_b":"38"}
+{"group_id":"G4379","condition_a":"but only when","condition_b":"even when no","answer_a":"510","answer_b":"520"}
+{"group_id":"G4555","condition_a":"from Monday through Friday only.","condition_b":"every day of the week.","answer_a":"14","answer_b":"10"}
+{"group_id":"G4569","condition_a":"food already in storage.","condition_b":"additional food needed after stored food runs out.","answer_a":"300","answer_b":"420"}
+{"group_id":"G4675","condition_a":"gives Maya 8 gold beads and takes 4 silver beads from her.","condition_b":"takes 8 gold beads from Maya and gives her 4 silver beads.","answer_a":"44","answer_b":"36"}
+{"group_id":"G4876","condition_a":"calendar-day","condition_b":"standard-month","answer_a":"22000","answer_b":"21600"}
+{"group_id":"G4979","condition_a":"halfway through","condition_b":"at the end of","answer_a":"32","answer_b":"72"}
+{"group_id":"G4986","condition_a":"the entire order.","condition_b":"each poster.","answer_a":"13","answer_b":"22"}
+{"group_id":"G4998","condition_a":"its current total.","condition_b":"additions since opening.","answer_a":"6","answer_b":"10"}
+{"group_id":"G5015","condition_a":"both Ava and Ben walk the entire trail.","condition_b":"only Ava walks the entire trail while Ben stays at the visitor center.","answer_a":"13","answer_b":"9"}
+{"group_id":"G5158","condition_a":"all three collections,","condition_b":"Maya's and Leo's collections only,","answer_a":"27","answer_b":"30"}
+{"group_id":"G5289","condition_a":"average weekly","condition_b":"total project","answer_a":"96","answer_b":"12"}
+{"group_id":"G5460","condition_a":"original","condition_b":"remaining","answer_a":"20","answer_b":"30"}
+{"group_id":"G5496","condition_a":"small boxes.","condition_b":"envelopes.","answer_a":"32","answer_b":"24"}
+{"group_id":"G5620","condition_a":"priced below the lower","condition_b":"not priced above the upper","answer_a":"54","answer_b":"49.8"}
+{"group_id":"G5718","condition_a":"also waters","condition_b":"does not water","answer_a":"14","answer_b":"16"}
+{"group_id":"G5794","condition_a":"excludes","condition_b":"includes","answer_a":"112","answer_b":"32"}
+{"group_id":"G5909","condition_a":"glove.","condition_b":"pair of gloves.","answer_a":"29","answer_b":"17"}
+{"group_id":"G6169","condition_a":"in a single weekly ride.","condition_b":"over all her weekly rides combined.","answer_a":"5","answer_b":"4"}
+{"group_id":"G6286","condition_a":"excludes","condition_b":"includes","answer_a":"37","answer_b":"36"}
+{"group_id":"G6346","condition_a":"opening","condition_b":"day after the opening","answer_a":"135","answer_b":"120"}
+{"group_id":"G6405","condition_a":"including","condition_b":"excluding","answer_a":"192","answer_b":"240"}
+{"group_id":"G6415","condition_a":"passenger carrying","condition_b":"pair of passengers sharing","answer_a":"16","answer_b":"14"}
+{"group_id":"G6427","condition_a":"full days.","condition_b":"scheduled workdays.","answer_a":"13","answer_b":"9"}
+{"group_id":"G6460","condition_a":"more","condition_b":"fewer","answer_a":"63","answer_b":"27"}
+{"group_id":"G6575","condition_a":"All the side walls are","condition_b":"Only the top course of each side wall is","answer_a":"36","answer_b":"12"}
+{"group_id":"G6672","condition_a":"only Nora's","condition_b":"both Nora's and Owen's","answer_a":"6","answer_b":"3"}
+{"group_id":"G6714","condition_a":"stays fixed;","condition_b":"is also doubled;","answer_a":"78","answer_b":"100"}
+{"group_id":"G6737","condition_a":"higher","condition_b":"lower","answer_a":"35","answer_b":"53"}
+{"group_id":"G7123","condition_a":"in each age division.","condition_b":"across all age divisions.","answer_a":"20","answer_b":"60"}
+{"group_id":"G7304","condition_a":"beginning","condition_b":"end","answer_a":"23","answer_b":"28"}
+{"group_id":"G7356","condition_a":"be","condition_b":"not be","answer_a":"10","answer_b":"48"}

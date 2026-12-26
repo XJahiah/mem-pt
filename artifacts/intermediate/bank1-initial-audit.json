@@ -1,0 +1,121 @@
+{
+  "n": 222,
+  "answers": 7104,
+  "original_zero": 62,
+  "original_correct": 554,
+  "original_missing": 415,
+  "clipped": 36,
+  "no_scalar": 83,
+  "original_zero_destinations": {
+    "B1": 14,
+    "B2": 1,
+    "B3": 1,
+    "B4": 24,
+    "hold": 22
+  },
+  "destinations": {
+    "B1": 90,
+    "B2": 5,
+    "B3": 6,
+    "B4": 41,
+    "hold": 80
+  },
+  "by_review": {
+    "fix": 41,
+    "hold": 80,
+    "keep": 101
+  },
+  "normalization_only_destinations": {
+    "B1": 210,
+    "B4": 10,
+    "B3": 2
+  },
+  "would_cross_but_held": [
+    3930
+  ],
+  "migrated": 52,
+  "migrated_reason": {
+    "fix": 41,
+    "keep": 11
+  },
+  "confirmed_n": 142,
+  "confirmed_correct_before": 359,
+  "confirmed_correct_after": 1705,
+  "wrong_to_right": 1386,
+  "right_to_wrong": 40,
+  "confirmed_changed_questions": 53,
+  "clean_histogram": {
+    "0": 14,
+    "1": 11,
+    "2": 9,
+    "3": 14,
+    "4": 13,
+    "5": 7,
+    "6": 14,
+    "7": 8
+  },
+  "clean_answers": 2880,
+  "clean_correct": 298,
+  "clean_wrong_candidates": 2533,
+  "clean_excluded": 49,
+  "clean_zeros": [
+    604,
+    1692,
+    2401,
+    3645,
+    3756,
+    4128,
+    4379,
+    4555,
+    5488,
+    5496,
+    5591,
+    6286,
+    6415,
+    6737
+  ],
+  "clean_truncated": 29,
+  "clean_near_cutoff": [
+    214,
+    1363,
+    3433,
+    3890,
+    4070,
+    4389,
+    6131,
+    6169
+  ],
+  "clean_unstable_if_clipped_correct": [
+    2990,
+    4389,
+    6131,
+    6169
+  ],
+  "rules": {
+    "cable": 30,
+    "cents": 31,
+    "clipped": 36,
+    "euro": 25,
+    "fraction": 38,
+    "hours": 25,
+    "incomplete": 2,
+    "million": 26,
+    "multiple": 12,
+    "nonnumeric": 20,
+    "percent": 61,
+    "root": 12,
+    "same": 6555,
+    "species": 23,
+    "swapped": 3,
+    "time": 142,
+    "time_conflict": 1,
+    "transcript": 62
+  },
+  "sha256": {
+    "train.jsonl": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+    "train_questions.csv": "2fbbe763fec874be0864a6cc8c028e14b555e7a6eae5bdd2a71a64c769d454ab",
+    "raw.jsonl": "99fdeca691e55f5c72cb97d227c3cc0fca4a74f73525bf6e6f8e1141e5fb8e56",
+    "review.psv": "ebf7154cc5bb3a2520df96c1ed567ac8b817842a72c1afeb513064b2355561e7",
+    "answers.py": "691a635dd77113e9a78e8e1813a314d0334b1fbf85015413c2dca291c0e3381f"
+  }
+}

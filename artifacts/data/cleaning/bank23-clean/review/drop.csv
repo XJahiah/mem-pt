@@ -1,0 +1,56 @@
+﻿id,source_bank,action,disposition,destination,source_gold,raw_correct,original_correct,clean_correct,clean_accuracy,changed_outputs,change_indices,diagnostic_value,example_index,example_pred,reason,reference_check,question,source_solution
+1255,3,drop,wrong_gold,,56,20,20,,,,,9.5,,,按文字关系反推为9.5张，不存在整数解；56把已知量与未知量调换了。,(25-6)/2,"The middle school sold 6 more than two times the number of fair tickets as it did tickets to the baseball game. If 25 fair tickets were sold, how many baseball game tickets did the school sell?","Two times the number of fair tickets is 25*2=<<25*2=50>>50 tickets
+50+6=<<50+6=56>>56 tickets
+#### 56"
+1958,2,drop,wrong_gold,,40,8,8,,,,,30,,,同一路程速度比3比4，时间比4比3，Rickey用30分钟，40是另一人的时间。,70*3/7,"Prejean's speed in a race was three-quarters that of Rickey. If they both took a total of 70 minutes to run the race, calculate the total number of minutes that Rickey took to finish the race.","Let's say Rickey took t minutes to finish the race.
+If Prejean's speed in the race was three-quarters that of Rickey, and Rickey took t minutes to finish the race, the time that Prejean took to finish the race is 3/4*t=3/4t
+Together, Rickey and Prejean took t+3/4t = 70
+They took 1 3/4 t hours=70 to finish the race
+This is 7/4t=70
+t=70*4/7
+The time that Rickey took to finish the race is t= <<40=40>>40 minutes
+#### 40"
+2364,2,drop,wrong_gold,,27,14,14,,,,,28,,,27只能使平均数恰好为75%，严格高于75%至少需28个整数分。,75*25-77*24+1,Ms. Mitsuko told the class that if the average score on their quiz is higher than 75% then they will get a pizza party. There are 25 students in the class. One student is absent and has to take the test the next day. The average score of the students who took the test was 77%. What is the lowest grade the absent student can get for the class to still get a pizza party?,"The total percentage the class needs to get is 18.75 because 25 x .75 = <<25*.75=18.75>>18.75
+The total percentage the class has absent the one student is <<18.48=18.48>>18.48
+The lowest the absent student can get and still have a pizza party is 27% because (18.75-18.48)x 100 = <<(18.75-18.48)*100=27>>27
+#### 27"
+3627,3,drop,wrong_gold,,330,17,17,,,,,318,,,完成63整轮再前进3步首次到达66步处，不需要到达后继续后退。,63*5+3,"When Jeffrey walks, for every three steps forward, he takes two steps backwards.  Therefore, if the distance between the house and the mailbox is 66 steps, what is the total number of steps Jeffrey takes when he goes from the house to the mailbox?","For every 3 steps forward, he adds 2 more backwards so each 'step' gained costs 5 actual steps
+66 steps distance * 5 steps moved = <<66*5=330>>330 steps total
+#### 330"
+3646,3,drop,wrong_gold,,3472,23,23,,,,,2897,,,库存中放进库房的575件属于未售出的订货，再加会重复计入。,(4458-1561),"Barney's grocery store sold out all of its items at the beginning of the pandemic, so they ordered extra items to restock the shelves. However, they ended up ordering far too much and have to keep the leftover items in the storeroom. If they ordered 4458 items, sold another 1561 items that day, and have 575 items in the storeroom, how many items do they have left in the whole store?","Barney's grocery store started with 0 items + 4458 they ordered = <<0+4458=4458>>4458 items total.
+That day they sold 1561 items, so 4458 total - 1561 sold = <<4458-1561=2897>>2897 items.
+If there are 575 items in the storeroom, then there are 575 + 2897 = <<575+2897=3472>>3472 items in the whole store.
+#### 3,472"
+4117,3,drop,wrong_gold,,4,22,22,,,,,-4,,,当前年龄11的两倍为22，Fouad已26岁。正4是两人同步长大后的倍数关系，非题面所问。,(2*11-26),Ahmed is 11 years old and Fouad is 26 years old. In how many years will Fouad's age be double Ahmed's current age?,"Let X be the number of years before Fouad's age doubles Ahmed's age.
+So (X+11)*2 = X+26.
+So X*2 + 22 = X + 26.
+So X = 26 - 22 = <<26-22=4>>4 years.
+#### 4"
+4778,2,drop,wrong_gold,,480,15,15,,,,,120,,,成交价为原价的20%，应付120美元，参考解误作降价20%。,600*.2,"After negotiating for the price of a phone, Karsyn bought a phone at 20% of the initial price. If the phone's initial price was $600, calculate how much she paid after negotiating.","If the initial price was $600, after negotiating the price, Karsyn paid 20/100*$600 = $<<20/100*600=120>>120 less.
+The price at which she bought the phone is $600-$120 = $<<600-120=480>>480
+#### 480"
+5181,2,drop,wrong_gold,,10,11,11,,,,,15,,,题干晚出发半小时，参考解误用20分钟。7.5英里的距离差按30英里每小时追上应需15分钟。,(15*.5)/(45-15)*60,"Jenny leaves her house at 8:00 with some cupcakes for her daughter's birthday party at school. She jogs to the school at 15 miles per hour. Half an hour later, her wife Anna realizes that Jenny used peanut butter frosting because she forgot one of the kids in the class had a severe peanut allergy. Jenny doesn't have her cell phone, so Anna leaves the house driving at 45 miles her hour to catch Jenny and warn her. How long does Anna spend traveling in minutes?","We know that the time that Anna spends traveling is 20 minutes less than Jenny's travel time: a = j - 20
+We also know that the distance both people travel is equal, so their speeds times their travel times must be equal: 15j = 45a
+Substituting the first equation into the second equation, we get 15j = 45(j - 20)
+Multiplying through the parentheses we get 15 j = 45j - 900
+Subtracting 45 j from both sides, we get -30j = -900
+Dividing both sides by -30, we get j = 30
+Since Anna travels 20 minutes less than Jenny, she traveled 30 minutes - 20 minutes = <<20-10=10>>10 minutes
+#### 10"
+5599,2,drop,wrong_gold,,184,12,12,,,,,68.8,,,步行24英里为慢跑的五倍，慢跑应为4.8英里。参考解将倍数关系反转。,40+24+24/5,"When doing her exercises, Mairead runs for 40 miles, walks for 3/5 times as many miles as she ran, and walks for five times the number of miles she jogged. Calculate the total distance Mairead has covered while doing her exercises.","Since the distance that Mairead jogged is 3/5 times the miles she ran, she jogged for 3/5*40 = <<3/5*40=24>>24 miles.
+The total distance that she covered while running and jogging is 24+40 = <<24+40=64>>64
+She also walked for 5*24 = <<5*24=120>>120 miles for her exercise.
+She covered 120+64 = <<120+64=184>>184 miles while doing her exercise.
+#### 184"
+6282,3,drop,wrong_gold,,21,16,16,,,,,22,,,21英寸只会刚好装满，溢出需超过21，按整英寸最少22；未指定精度时无最小实数。,72-(10+20+30-9)+1,"There is a massive rainstorm lasting 4 days.  There is an area that collects water to prevent flooding in the area.  It ends up overflowing on the 4th day.  The area can hold the equivalent of 6 feet of rain.  It can also drain out the equivalent of 3 inches of rain per day to the nearby river without causing problems.  The first day it rained 10 inches.  The second day it rained twice that much.  On the third day, it rained 50% more than the second day.  It flooded the fourth day before getting a chance to do any of the draining.  What is the minimum amount it rained on the fourth day?","The second day it rained 10*2=<<10*2=20>>20 inches
+On the third day it rained 20*1.5=<<20*1.5=30>>30 inches
+So in the first 3 days, it rained 10+20+30=<<10+20+30=60>>60 inches
+It drained 4-1=<<4-1=3>>3 days
+So it drained 3*3=<<3*3=9>>9 inches
+That means on the start of the fourth day, there were 60-9=<<60-9=51>>51 inches in the pond
+The area can hold 6*12=<<6*12=72>>72 inches
+So it rained at least 72-51=<<72-51=21>>21 inches
+#### 21"
+6882,3,drop,wrong_gold,,1000,23,23,,,,,3500,,,充值本人借记卡属于自有资金转账。总剩余为3500，1000只是一部分余额。,5000-1500,"Brendan works online and is paid every week. Once he gets the money, he recharges his debit card with half of his pay. In June, he earned $5000 and bought himself a used car worth $1500. What is his total amount of remaining money at the end of the month?","The total amount of money used to charge the debit card is 1/2*$5000 = $<<1/2*5000=2500>>2500.
+When he buys the used car, he still has $2500 - $1500 = $<<2500-1500=1000>>1000 left.
+#### 1000"

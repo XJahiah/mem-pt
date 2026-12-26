@@ -1,0 +1,24 @@
+{
+  "group_id": "G1452",
+  "items": [
+    {
+      "kind": "contrast_a",
+      "question": "Two delivery vans travel from a warehouse to a store 120 miles away without stopping. The blue van travels at 40 miles per hour, and the white van travels at 30 miles per hour. The white van leaves 20 minutes before the blue van. How many minutes earlier does the blue van arrive than the white van?",
+      "answer": "The blue van's travel time is 120 / 40 = 3 hours, or 3 × 60 = 180 minutes.\nThe white van's travel time is 120 / 30 = 4 hours, or 4 × 60 = 240 minutes.\nMeasure both arrival times from the white van's departure. Since the blue van leaves 20 minutes later, it arrives at minute 20 + 180 = 200. The white van arrives at minute 0 + 240 = 240.\nThe blue van arrives 240 - 200 = 40 minutes earlier.\n#### 40",
+      "covers": [
+        1452
+      ],
+      "audit": "变化短语为“before the blue van”，B中对应为“after the blue van”；除此之外题干逐字及标点相同，数字和数量词顺序一致。出发间隔固定为20分钟，小于行程时长差60分钟。关键算式：240−(20+180)=40。独立复算：120÷40×60=180，120÷30×60=240，240−180−20=40。验算：200−20=180，240−0=240，蓝车始终先到。若误用B中将20分钟加到白车行程时长上的操作，得到(20+240)−180=80分钟，不等于40。"
+    },
+    {
+      "kind": "contrast_b",
+      "question": "Two delivery vans travel from a warehouse to a store 120 miles away without stopping. The blue van travels at 40 miles per hour, and the white van travels at 30 miles per hour. The white van leaves 20 minutes after the blue van. How many minutes earlier does the blue van arrive than the white van?",
+      "answer": "The blue van's travel time is 120 / 40 = 3 hours, or 3 × 60 = 180 minutes.\nThe white van's travel time is 120 / 30 = 4 hours, or 4 × 60 = 240 minutes.\nMeasure both arrival times from the blue van's departure. Since the white van leaves 20 minutes later, it arrives at minute 20 + 240 = 260. The blue van arrives at minute 0 + 180 = 180.\nThe blue van arrives 260 - 180 = 80 minutes earlier.\n#### 80",
+      "covers": [
+        1452
+      ],
+      "audit": "变化短语为“after the blue van”，A中对应为“before the blue van”；唯一改变的是出发先后关系，间隔大小仍为20分钟。关键算式：(20+240)−180=80。独立复算：120÷40×60=180，120÷30×60=240，240−180+20=80。验算：180−0=180，260−20=240，蓝车始终先到。若误用A中将20分钟加到蓝车行程时长上的操作，得到240−(20+180)=40分钟，不等于80。白车由提前20分钟变为延后20分钟，其到达时刻及到达差均增加40分钟，80−40=40。"
+    }
+  ],
+  "issue": ""
+}

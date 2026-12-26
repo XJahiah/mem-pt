@@ -1,0 +1,233 @@
+﻿id,action,destination,source_gold,original_correct,clean_correct,clean_accuracy,changed_outputs,change_indices,new_hold,diagnostic_value,example_index,example_pred,reason,reference_check,question,source_solution
+108,drop,,41,7,,,,,0,574,,,每天 4×1.5+5×(1.5+5.5)=41，题目问 14 天总花费。,,"Henry took 9 pills a day for 14 days. Of these 9 pills, 4 pills cost $1.50 each, and the other pills each cost $5.50 more. How much did he spend in total on the pills?","There were 9-4 = <<9-4=5>>5 other pills
+Each of the other pills cost 1.50+5.50 = <<1.50+5.50=7>>7 dollars each.
+The 5 pills cost a total of 7*5 = <<7*5=35>>35 dollars.
+The first 4 pills cost 1.50*4 = <<1.50*4=6>>6 dollars in total.
+Henry spent a total of 35+6 = <<35+6=41>>41 dollars.
+#### 41"
+167,drop,,1920,0,,,,,0,19200,,,片长 120×1.6=192 分钟，每分钟 50×2=100 美元。,,"Janet filmed a new movie that is 60% longer than her previous 2-hour long movie.  Her previous movie cost $50 per minute to film, and the newest movie cost twice as much per minute to film as the previous movie.  What was the total amount of money required to film Janet's entire newest film?","The first movie was 2*60=<<2*60=120>>120 minutes
+So this movie is 120*.6=<<120*.6=72>>72 minutes longer
+So this movie is 192 minutes
+It also cost 50*2=$<<50*2=100>>100 per minute to film
+So it cost 192*100=$1920
+#### 1920"
+228,drop,,40,0,,,,,0,80,,,开车 200×60%=120 人，乘公交 80÷2=40 人，问两者之差。,,"A company has 200 employees.  60% of the employees drive to work.  Of the employees who don't drive to work, half take public transportation. How many more employees drive to work than take public transportation?","Drive to work:200(.60)=<<200*.60=120>>120
+Don't Drive to work:200-120=<<200-120=80>>80
+Public Transportation:80(.50)=40 employees
+80-40=<<80-40=40>>40 employees
+#### 40"
+356,drop,,66,1,,,,,0,64,,,答对 24 题，4 轮全对，24×2+4×4。原解析末步与 #### 标签不一致。,,"Students at Highridge High earn 2 points for each correct answer during a quiz bowl If a student correctly answers all the questions in a round, the student is awarded an additional 4 point bonus. They played a total of five rounds each consisting of five questions. If James only missed one question, how many points did he get?","If James only missed one question in all five rounds of five questions, he correctly answered 5 * 5 - 1 = <<5*5-1=24>>24 questions
+Before the bonus, James earned 24 correct answers * 2 points/answer = <<24*2=48>>48 points.
+Since missing one question would only disqualify him from receiving a bonus in one round, he would earn a bonus for 5-1=<<5-1=4>>4 rounds.
+He should expect a bonus of 4 rounds* 4 points/round= <<4*4=16>>16 points.
+Including his bonus, James scored a total of 48 + 16 = <<48+16=64>>64 points.
+#### 66"
+399,drop,,30,3,,,,,0,20,,,原解将 Jack 的个人速率算成每小时 4 件。按恒定可加速率应为 8−6=2 件，Tony 做了 24 件，480÷24=20。由此 Tony 又比 Jack 快，与题干冲突。20 只作诊断，不替换原标签。,480/(68-6*6-4*(8-6)),"Sam works at the Widget Factory, assembling Widgets. He can assemble 1 widget every 10 minutes. Jack from the loading dock can help assemble widgets when he doesn't have anything else to do. When he helps, they put together 2 complete widgets every 15 minutes. Recently the factory hired Tony to help assemble widgets. Being new to the job, he doesn't work as fast as Sam or Jack. Yesterday Sam worked for 6 hours before he had to leave work early for a dentist appointment. Jack was able to help out for 4 hours before he had to go back to the loading dock to unload a new shipment of widget materials. Tony worked the entire 8-hour shift. At the end of the day, they had completed 68 widgets. How long does it take Tony to assemble a Widget, in minutes?","Sam completes a widget every 10 minutes.
+When Jack helps they finish 2 in 15 minutes. Sam has finished 1 widget and has begun working on another one, and Jack finishes the second one at 15 minutes. So it takes Jack 15 minutes to complete a widget.
+Sam worked for 6 hours yesterday, so he was able to complete 6 hours * 60 minutes per hour / 10 minutes per widget = <<6*60/10=36>>36 widgets.
+Jack worked for 4 hours, so he was able to complete 4 hours * 60 minutes per hour / 15 minutes per widget = <<4*60/15=16>>16 widgets.
+Sam, Jack, and Tony were able to complete 68 widgets together. So of those, Tony personally completed 68 widgets - 36 widgets - 16 widgets = <<68-36-16=16>>16 widgets.
+It took Tony 8 hours to complete those 16 widgets, so he takes 8 hours * 60 minutes per hour / 16 widgets = <<8*60/16=30>>30 minutes per widget.
+#### 30"
+424,drop,,750,3,,,,,0,6825,,,早上煮的是 9/10 千克，剩余 (10−0.9)×3/4×1000 克。,,Rose had 10 kilograms of rice. She cooked 9/10 kilograms in the morning and 1/4 of the remaining in the evening. How many grams of rice did she have left?,"Rose cooked 10 x 9/10 = <<10*9/10=9>>9 kilograms of rice in the morning.
+She had 10 - 9 = <<10-9=1>>1 kilogram of rice left then.
+One kilogram is equal to 1 x 1000 = <<1*1000=1000>>1000 grams.
+So, Rose cooked 1000 x 1/4 = <<1000*1/4=250>>250 grams of rice in the evening.
+Therefore, she has 1000 - 250 = <<1000-250=750>>750 grams of rice left.
+#### 750"
+474,drop,,6,0,,,,,0,12,,,30 人中 12 人选柠檬，剩余 18 人中 6 人选芒果，橙汁为 12 人。,,"A club with 30 members ordered fruit juices. Two-fifths of them ordered lemon juice. One-third of the remaining members ordered mango juice, and the rest ordered orange juice. How many members ordered orange juice?","30 x 2/5 = <<30*2/5=12>>12 members ordered lemon juice.
+So, 30 - 12 = <<30-12=18>>18 members did not order lemon juice.
+Since 1/3 of the remaining ordered mango juice, then 18 x 2/3 = <<18*2/3=12>>12 members ordered mango juice.
+Therefore, 18 - 12 = <<18-12=6>>6 members ordered orange juice.
+#### 6"
+803,drop,,17,6,,,,,0,16,,,只要求每人拿到指定款，未禁止多买。11 个买两包加一个花 7 美元，14 个买三包花 9 美元。可行最低总价为 16 美元，原标 17 不是最小值。,2*3+1+3*3,"An elementary school teacher is making Halloween goodie bags for her class.  She wants the bags to be personalized, so she surveys her students asking whether they'd like a vampire-themed bag or a pumpkin-themed bag.  Of her 25 students, 11 indicate they want the vampire-themed bag and 14 indicate they want the pumpkin-themed bag.  The store the teacher shops at sells packs of 5 of each theme at a price of $3 per package, as well as individual bags of each theme at a price of $1 each.  What is the least amount of money the teacher can spend on the bags if she buys every student the theme they requested?","Because it is cheaper to buy the packs of 5, the teacher should satisfy the 11 students who want the vampire theme with 2 packs of 5 and 1 individual bag. This will cost the teacher 2*3 + 1*1 = $<<2*3+1*1=7>>7.
+Similarly, the 14 students who want a pumpkin-themed bag can be satisfied by 2 packs of 5 and 4 individual bags at a cost of 2*3 + 4*1 = $<<2*3+4*1=10>>10.
+Therefore, the teacher must spend 7 + 10 = $<<7+10=17>>17.
+#### 17"
+1052,drop,,25,0,,,,,0,30,,,John 现年 (79+5)÷2=42，James 比他小 35−23=12 岁。,,James turned 23 the same time John turned 35.  Tim is 5 years less than twice John's age.  If Tim is 79 how old is James?,"James is 35-23=<<35-23=12>>12 years younger than John
+5 years less than Tim's age is 79-5=74 years old
+So John is 74/2=<<74/2=37>>37 years old
+That means James is 37-12=<<37-12=25>>25 years old
+#### 25"
+1081,drop,,2460,0,,,,,0,1060,,,第二蜂箱有 800 只，每只产 0.5×1.4 升，总计 500+560。,,John has 2 hives of bees.  One of the hives has 1000 bees and produces 500 liters of honey.  The second has 20% fewer bees but each bee produces 40% more honey.  How much honey does he produce?,"The second hive has 20/100*1000 = <<20/100*1000=200>>200 fewer bees.
+This translates to 1000-200 = <<1000-200=800>>800 bees.
+Each bee in the first hive produces 1000/500 = <<1000/500=2>>2 liters
+The second hive has bees each producing 1.4*2 = <<1.4*2=2.8>>2.8 liters
+The total amount of honey produces by the bees in the second hive is 2.8*700 = <<2.8*700=1960>>1960
+The total honey produced is 1960+500 = <<1960+500=2460>>2460 liters
+#### 2460"
+1593,drop,,9,1,,,,,0,17,,,Yun 剩 8 个，Marion 有 8×1.25+7。,,"Yun had 20 paperclips initially, but then lost 12. Marion has 1/4 more than what Yun currently has, plus 7. How many paperclips does Marion have?","Yun has 20-12= <<20-12=8>>8 paperclips.
+Marion has 8/4 + 7 = <<8/4+7=9>>9 paperclips
+#### 9"
+2338,drop,,30,1,,,,,0,25,,,10 满瓶各 2 杯，5 半瓶各 1 杯。,,A bottle can hold 2 cups of water. How many cups of water are needed to fill up 10 whole bottles and 5 half-capacity bottles?,"For 10 whole bottles, you will need 10*2=<<10*2=20>>20 cups of water.
+With 5 half-capacity bottles, it requires 5*1=<<5*1=5>>5 cups of water.
+In total, you need to have 25+5=<<25+5=30>>30 cups of water to fill them all.
+#### 30"
+2620,drop,,22,0,,,,,0,57,,,花掉 12、9、7 枚，另获父母 7×7 枚，余 36−12−9−7+49。,,"Ryan started with 36 tokens at the arcade. Ryan wasted a third of his tokens on Pac-Man, a fourth of his tokens on Candy Crush, and 7 on Ski-ball. Then, his parents bought him seven times as many tokens as he spent on Ski-ball. How many tokens did Ryan end up with?","Ryan used 36/3 = <<36/3=12>>12 tokens on Pac-Man.
+Ryan used 36/4 = <<36/4=9>>9 tokens on Candy Crush.
+Ryan used a total of 12+9+7 = <<12+9+7=28>>28 tokens on all three games.
+Ryan had 36-28 = <<36-28=8>>8 tokens left.
+Ryan’s parents bought him 2*7 = <<2*7=14>>14 more tokens.
+Ryan had 8+14 = <<8+14=22>>22 tokens after his parents bought him some.
+#### 22"
+2673,drop,,70,0,,,,,0,120,,,三个月分别存 10、40、70 美元，问累计金额。,,"It took Alice three months to save up to buy new shoes. If she saved 10 dollars the first month and 30 more each month, how much did she have saved by the end of the third month?","The first month she saved 10 dollars
+By the second month, she had 10+30=<<10+30=40>>40 dollars saved
+By the third month, she had 40+30=<<40+30=70>>70 dollars saved
+#### 70"
+2770,drop,,106,0,,,,,0,108,,,5×10+10×2+6×3+10×2。,,Robert and Teddy are planning to buy snacks for their friends.  Robert orders five boxes of pizza at $10 each box and ten cans of soft drinks at $2 each. Teddy buys six hamburgers at $3 each and an additional ten cans of soft drinks. How much do they spend in all?,"Five boxes of pizza cost 5 x $10 = $<<5*10=50>>50.
+Ten cans of soft drinks cost 10 x $2 = $<<10*2=20>>20.
+So, Robert spends $50 + $20 = $<<50+20=70>>70.
+Six hamburgers cost 6 x $3 = $<<6*3=18>>18.
+Thus, Teddy spends $18 + $20 = $<<18+20=38>>38.
+Therefore, they spend $70 + $38 = $<<70+38=108>>108 in all.
+#### 106"
+2867,drop,,23,2,,,,,0,40.5,,,同程用时与速度成反比。Dean 用 9 小时，Micah 用 13.5，Jake 用 18。,,"Micah, Dean, and Jake are all training for a marathon organized by a local NGO to support children in their town who have cancer. Micah runs 2/3 times as fast as Dean. It takes Jake 1/3 times more time to finish the marathon than it takes Mica. If Dean takes 9 hours, what's the total time the three take to complete the marathon?","If Dean takes 9 hours to finish the marathon, it takes Micah 2/3 * 9 hours = <<9*2/3=6>>6 hours to finish the marathon.
+It takes Jake 1/3 * 6 hours = <<1/3*6=2>>2 more hours to finish the marathon than Micah.
+Jake takes a total of 6 hours + 2 hours = <<6+2=8>>8 hours to finish the marathon.
+Micah, Dean, and Jake take a total of 8 hours + 6 hours + 9 hours = <<8+6+9=23>>23 hours to finish the marathon.
+#### 23"
+2882,drop,,4,1,,,,,0,0,,,一加仑已用 3/8+5/8=1，无剩余。,,"Dexter and Jay are using a gallon of white paint to paint the walls. Dexter used 3/8 of the gallon of paint while Jay used 5/8 of a gallon of paint. If a gallon is equal to 4 liters, how many liters of paint were left from Dexter and Jay combined?","Dexter used 4 x 3/8 = 3/2 liters of paint.
+Jay used 4 x 5/8 = 5/2 liters of paint.
+Together, they used 3/2 + 5/2 = <<3/2+5/2=4>>4 liters of paint.
+Since each of them used a gallon of paint, then they both used 2 x 4 = <<2*4=8>>8 liters of paint together.
+Therefore, 8 - 4 = <<8-4=4>>4 liters of paint were left.
+#### 4"
+2937,drop,,168,1,,,,,0,84,,,8×15÷2=60 人，24 名女生各 2 盒，36 名男生各 1 盒。,,"The lunchroom is full of students: 40% are girls and the remainder are boys. There are 2 monitors for every 15 students. There are 8 monitors. Every boy drinks, on average, 1 carton of milk, and every girl drinks, on average, 2 cartons of milk. How many total cartons of milk are consumed by the students in the lunchroom?","There is 1 monitor for every fifteen students because 30 / 2 = <<30/2=15>>15
+There are 120 students because 8 x 15 = <<8*15=120>>120
+60% of the lunchroom is boys because 100 - 40 = <<100-40=60>>60
+There are 72 boys because 120 x .6 = <<120*.6=72>>72
+There are 48 girls because 120 x .4 = <<120*.4=48>>48
+The boys drink 72 cartons of milk because 72 x 1 = <<72*1=72>>72
+The girls drink 96 cartons of milk because 48 x 2 = <<48*2=96>>96
+They drink 168 cartons of milk because 72 + 96 = <<72+96=168>>168
+#### 168"
+3263,drop,,16,0,,,,,0,4,,,收到 14 根，另买 2 根，问蛀牙数量为 16÷4。,,Andy gets a cavity for every 4 candy canes he eats. He gets 2 candy canes from his parents and 3 candy canes each from 4 teachers. Then he uses his allowance to buy 1/7 as many candy canes as he was given. How many cavities does he get from eating all his candy canes?,"First find how many candy canes Andy gets from his teachers: 3 canes/teacher * 4 teachers = <<3*4=12>>12 canes
+Then add the number of candy canes he gets from his parents: 12 canes + 2 canes = <<12+2=14>>14 canes
+Then divide that number by 7 to find the number of canes he buys: 14 canes / 7 = <<14/7=2>>2 canes
+Then add the number of candy canes he gets from each source to find the total number: 2 canes + 14 canes = <<2+14=16>>16 canes
+Then divide the total number of candy canes by the number of candy canes it takes to get one cavity to find the number of cavities Andy gets: 16 canes / 4 canes/cavity = <<16/4=4>>4 cavities
+#### 16"
+3363,drop,,28,0,,,,,0,32,,,红 3 双，蓝 6 双，黑 3 双，白 4 双，共 16 双即 32 只。,,"Joseph had socks of many different colors. His dresser drawer was filled to overflowing with red, blue, black, and white socks. Uncertain of how many pairs he had of each color, he began to sort his socks. He discovered that he had three more pairs of blue socks than he had pairs of black socks.  He had one less pair of red socks than he had pairs of white socks. He had twice as many blue socks as he had of red socks. And he counted a total of 6 red socks.  What is the total number of Joseph's socks?","Starting with 6 red socks, twice the number of blue socks as red meant Joseph had 2*6=12 blue socks.
+With one less pair of red socks than white socks, this meant 2 fewer red socks than white, for a total of 6-2=<<6-2=4>>4 white socks.
+Also, 12 blue socks=6 pairs of blue socks.
+With three more pairs of blue socks than pairs of black socks, this means he had 6-3=<<6-3=3>>3 pairs of black socks.
+And three pairs of black socks corresponds to 3*2=<<3*2=6>>6 black socks.
+Thus, in total, he had 6+12+4+6=<<6+12+4+6=28>>28 socks.
+#### 28"
+3529,drop,,3,0,,,,,0,13,,,按两队支持者互斥，50−50×0.40−50×0.34。,,"During one game, a total of 50 people attended a baseball team’s games. Forty percent and thirty-four percent of the audiences are supporters of the first and second teams, respectively. How many people attended the game did not support either of the teams?","50 x 60/100 = <<50*60/100=30>>30 people support the first team.
+50 x 34/100 = <<50*34/100=17>>17 people support the second team.
+So, a total of 30 + 17 = <<30+17=47>>47 people supported the first and second teams.
+Thus, 50 - 47 = <<50-47=3>>3 people did not support either team.
+#### 3"
+3715,drop,,115,2,,,,,0,95,,,5 箱拆为 25 包，其余 7 箱分成 70 组。利润 25×3+70×2−12×10。,,"Sam bought a dozen boxes, each with 30 highlighter pens inside, for $10 each box. He rearranged five of these boxes into packages of six highlighters each and sold them for $3 per package. He sold the rest of the highlighters separately at the rate of three pens for $2. How much profit did he make in total, in dollars?","Sam bought 12 boxes x $10 = $<<12*10=120>>120 worth of highlighters.
+He bought 12 * 30 = <<12*30=360>>360 highlighters in total.
+Sam then took 5 boxes × 6 highlighters/box = <<5*6=30>>30 highlighters.
+He sold these boxes for 5 * $3 = $<<5*3=15>>15
+After selling these 5 boxes there were 360 - 30 = <<360-30=330>>330 highlighters remaining.
+These form 330 / 3 = <<330/3=110>>110 groups of three pens.
+He sold each of these groups for $2 each, so made 110 * 2 = $<<110*2=220>>220 from them.
+In total, then, he earned $220 + $15 = $<<220+15=235>>235.
+Since his original cost was $120, he earned $235 - $120 = $<<235-120=115>>115 in profit.
+#### 115"
+3822,drop,,5,5,,,,,0,10,,,目标 45 票，已承诺 30 票，另有 (30−5)÷5=5 票。考虑中的 5 票未承诺。,,"Alec is running for Class President. He thinks that if he can get three-quarters of the class to vote for him then there is no chance anyone else can beat him. Half of the class have already said they will vote for him but out of the remaining students, only 5 have said they are thinking about voting for him. He surveys the students who are thinking about voting for someone else, and changes his flyers to reflect the issues these students are concerned about. This results in a fifth of these students saying they'll vote for him. If Alec's class has 60 students and everyone who said they will vote for him does so, how many more votes does Alec need to reach his goal number of votes?","To calculate Alec's goal number of votes, we need to know that 60 students / 4 = <<60/4=15>>15 students is equal to one-quarter of the class students.
+Alec's goal is therefore 15 students * 3 quarters = <<15*3=45>>45 votes.
+Half of the class said they will vote for him, so there are already 60 students / 2 = <<60/2=30>>30 votes.
+Another 5 students are thinking about voting for him which leaves a total so far of 30 + 5 = <<30+5=35>>35 votes.
+This means there are 60 students - 35 voting for Alec = <<60-35=25>>25 students not voting for Alec.
+A fifth of these decided to vote, so this is a further 25 students / 5 = <<25/5=5>>5 votes.
+Alec is therefore receiving a total of 35 + 5 = <<35+5=40>>40 votes.
+So he has missed his goal by 45 goal votes - 40 actual votes = <<45-40=5>>5 votes.
+#### 5"
+3995,drop,,96,2,,,,,0,576,,,每块面积为 6 平方英寸，地面面积 48×72，需 48×72÷6 块。,,"Kimiko is retiling her kitchen floor. Each tile is 6 square inches. If her kitchen is 48 inches by 72 inches, how many tiles does Kimiko need to buy?","First figure out how many tiles are in one row by dividing the kitchen's width by each tile's width: 48 inches / 6 inches/tile = <<48/6=8>>8 tiles in one row
+Then figure out how many rows of tiles there are by dividing the kitchen's height by each tile's height: 72 inches / 6 inches/tile = <<72/6=12>>12 rows of tiles
+Then multiply the number of rows by the number of tiles per row to find the total number of tiles Kimiko needs to buy: 8 tiles/row * 12 rows = <<8*12=96>>96 tiles
+#### 96"
+4099,drop,,360,0,,,,,0,2160,,,镍占 10%，铜占 30%，720÷0.1×0.3。,,"Big Dig Mining Company mines three different types of ore: copper, iron, and nickel. Across all their mines, 10% of their output is nickel, 60% is iron, and the rest is copper. They mine 720 tons of nickel a day. How many tons of copper does Big Dig Mining Company mine daily?","Let R be the total ore output of the company.
+Of Big Dig’s output, 100 - 10 - 60 = <<100-10-60=30>>30% is nickel.
+Since 720 is 60% of 100% of their output, 720 / R = 60 / 100.
+Thus, Big Dig mines R = 100 * 720 / 60 = <<100*720/60=1200>>1200 tons of ore daily.
+Therefore, Big Dig mines 1200 * 30 / 100 = <<1200*30/100=360>>360 tons of copper daily.
+#### 360"
+4100,drop,,6,1,,,,,0,8,,,四个检查点之间有三个间隔，每段 (26−2)÷3。,,"A 26-mile circular marathon has four checkpoints inside it. The first is one mile from the start line, and the last checkpoint is one mile from the finish line. The checkpoints have equal spacing between them. How many miles apart are each of the consecutive checkpoints between the start-finish line?","The checkpoints are 1 mile from the start and finish, so they are spaced along 26 - 1 - 1 = 24 miles.
+There are 4 equally spaced checkpoints, so the checkpoints are 24 / 4 = <<24/4=6>>6 miles apart.
+#### 6"
+4105,drop,,49,0,,,,,0,77,,,三天分别 14、7、56 个。,,"Andrew eats 14 donuts on Monday, and half as many on Tuesday. On Wednesday Andrew eats 4 times as many as he did on Monday.  How many donuts did Andrew eat total in the three days?","Monday:14
+Tuesday:14/2=7
+Wednesday:4(7)=28
+Total:14+7+28=<<14+7+28=49>>49 donuts
+#### 49"
+4235,drop,,780,2,,,,,0,1260,,,四次减半前为 60×2⁴=960，迁入迁出前为 960+400−100。,,"After 100 new people move into a town, 400 of the original population move out. Every year afterward, the town’s population is halved. After 4 years, the population is 60 people. Before the new people moved in, how many people lived in the town?","If the population is halving then at the end of the third year, the population must have been 60 people in the fourth year * 2 = <<60*2=120>>120 people.
+In the second year, the population was 120 people in the third year * 2 = <<120*2=240>>240 people.
+And in the first year, the population was 240 people in the third year * 2 = <<240*2=480>>480 people.
+Additional people moved out in the first year, so accounting for these shows the population was 480 people + 400 people who moved out = <<480+400=880>>880 people.
+Then removing the new people shows there were originally 880 people – 100 new people = <<880-100=780>>780 people.
+#### 780"
+4428,drop,,560,0,,,,,0,840,,,前三段共 80+160+40=280 英里，最后一段是此前总和的两倍，合计 840。,,"Rick took off on a road trip for the summer.  He traveled to the first destination on his trip, and then from there, he traveled twice the distance to this second destination.  The third point on his trip was 40 miles away, which was half the distance he traveled from the beginning to his first destination.  The final destination took twice the amount of driving of all the other legs put together.  How many miles in total did he travel across all the legs of the trip?","If the third leg of Rick's trip was half the distance of the first leg, was 40 miles, this means the first leg was 40*2=<<40*2=80>>80 miles long
+If the second leg of the trip was twice the distance of the first leg, that means it was 80*2=<<80*2=160>>160 miles long
+If the fourth leg was equal in distance to the total amount traveled across the first 3 legs, that means it was equal to 40+80+160= <<280=280>>280 miles long
+This means in total Rick traveled 280+280= <<280+280=560>>560 miles
+#### 560"
+4694,drop,,90,2,,,,,0,180,,,三周分别落叶 400、600×0.4=240、240×0.75=180 片，最后剩 180 片。,,"A tree had 1000 leaves before the onset of the dry season, when it sheds all its leaves. In the first week of the dry season, the tree shed 2/5 of the leaves. In the second week, it shed 40% of the remaining leaves.  In the third week, the tree shed 3/4 times as many leaves as it shed on the second week. Calculate the number of leaves the tree hadn't shed by the third week.","In the first week, the tree shed 2/5*1000 = <<2/5*1000=400>>400 leaves.
+The number of leaves remaining on the tree at the end of the first week is 1000-400 = <<1000-400=600>>600
+In the second week, the tree shed 40/100*600 = <<40/100*600=240>>240 leaves.
+The number of leaves remaining on the tree is 600-240 = <<600-240=360>>360
+The third week the tree shed 3/4 of its leaves, a total of 3/4*360 = <<3/4*360=270>>270 leaves.
+The number of leaves remaining on the tree is 360-270 = <<360-270=90>>90 leaves.
+#### 90"
+4796,drop,,140,0,,,,,0,120,,,20 辆卡车，5×20 辆坦克，总计 120 辆。,,"In a yard, the number of tanks is five times the number of trucks. If there are 20 trucks in the yard, calculate the total number of tanks and trucks in the yard.","There are 5*20 = <<5*20=100>>100 tanks in the yard.
+Altogether, there are 100+20 = <<100+20=120>>120 trucks and tanks in the yard.
+#### 140"
+4943,drop,,50,0,,,,,0,600,,,200 打是 2400 块饼干，需 2400÷40×10 个半加仑。,,Juan needs 10 half-gallons of milk to bake 40 cookies with. How many half-gallons of milk does Juan need to bake 200 dozen cookies?,"If 10 half-gallons of milk bake 40 cookies, then one half-gallon of milk bakes 40/10 = 4 cookies.
+If one half-gallon of milk bakes 4 cookies. to bake 200 cookies, you'll need 200/4 = <<200/4=50>>50 half-gallons of milk
+#### 50"
+5436,drop,,55,4,,,,,0,50,,,5 种产品之间有 4 次间隔，4×5+30 分钟。,,"Wendy has 5 facial products she puts on in the morning and she waits 5 minutes between each product.  She also spends an additional 30 minutes putting on her make-up.  How much time does it take her to put on her ""full face?""","She puts on 5 products that take 5 minutes each so it takes her 5*5 = <<5*5=25>>25 minutes
+It takes 25 minutes to put the products on and an additional 30 minutes for her make-up so all total it takes her 25+30 = <<25+30=55>>55 minutes
+#### 55"
+5598,drop,,128,0,,,,,0,192,,,按每条毛巾等重，Frances 占五分之一，共 60÷5×16 盎司。,,"Mary just arrived at the beach. She has 4 times as many towels as Frances does. The total weight of their towels is 60 pounds. If Mary has 24 towels, how much do Frances's towels weigh in ounces?","Frances has 24/4 = <<24/4=6>>6 towels.
+They have 24+6=<<24+6=30>>30 towels.
+Each towel weighs 60/30=<<60/30=2>>2 pounds.
+Frances’s towels weigh a total of 2*4 = <<2*4=8>>8 pounds
+Frances’s towels weigh a total of 8*16 = <<8*16=128>>128 ounces
+#### 128"
+5782,drop,,380,0,,,,,0,330,,,原有 100，前两周分别新增 50、100，后两周合计 80。,,"Palmer loves taking photos and has an album of 100 photos under her bed to mark memories of places she's been. She recently went on a long trip to Bali. Palmer took 50 new pictures in the first week and twice that many in the second week. She was running out of space at the end of her trip and took only 80 new photos total across the third and fourth weeks. If she adds the pictures from Bali to her collection, how many total photos does Palmer have under her bed now?","While in Bali, Palmer took 50 pictures in the first week and thus 2 * 50 photos = <<50*2=100>>100 photos in the second week.
+The total number of photos she took in Bali is 50 photos on the first week + 100 photos on the second week + 130 photos = <<50+100+130=280>>280 photos.
+When she adds the photos she from Bali to her album, Palmer has a total of 280 +100 = <<280+100=380>>380 photos.
+#### 380"
+5936,drop,,500,2,,,,,0,1400,,,每人做 9 个蛋糕，按用完所带面粉计，2×9×100−400 克。,,"Traci and Harris are baking cakes together. Traci has brought flour from her own house and Harris has 400g of flour in his house. Each cake needs 100g of flour and Traci and Harris have created 9 cakes each. How much flour, in grams, did Traci bring from her own house?","To make the cakes, Traci and Harris used a total of 9 cakes * 100g of flour per cake = <<9*100=900>>900g of flour.
+Traci therefore brought 900g of needed flour – 400g of flour from Harris’ flour = 500g of flour from her own house.
+#### 500"
+6409,drop,,90,1,,,,,0,180,,,红 20 双，黑 10 双，白 60 双，问袜子只数即 90×2。,,James has 20 pairs of red socks and half as many black socks.  He has twice as many white socks as red and black combined.  How many total socks does he have combined?,"He has 20/2=<<20/2=10>>10 black socks
+So he has 20+10=<<20+10=30>>30 black and red socks
+So he has 30*2=<<30*2=60>>60 white socks
+So he has 60+30=<<60+30=90>>90 total socks
+#### 90"
+6768,drop,,7,0,,,,,0,13,,,Emily 头发长 20+6=26 英寸，Kate 是她的一半。,,"Kate's hair is half as long as Emily's hair. Emily’s hair is 6 inches longer than Logan's hair. If Logan hair is 20 inches, how many inches is Kate’s hair?","Emily’s hair is 20-6 = <<20-6=14>>14 inches long.
+Kate's hair 14/2= <<14/2=7>>7 inches long.
+#### 7"
+7182,drop,,4,0,,,,,0,10,,,2x+5=20+x/2，解得 x=10。,,"If you double a number and add 5 to the result, then that's 20 more than half of the original number. What's the original number?","Let x be the original number.
+2*x+5=20+x/2
+2*x-x/2=15
+4*x-x=30
+3*x=30
+x=<<10=10>>10
+#### 4"
+7401,drop,,10850,0,,,,,0,10750,,,7000×3/4+5000×4/5+3000×1/2=5250+4000+1500。,,"Mr. Finnegan has 3 tanks with a capacity of 7000 gallons, 5000 gallons, and 3000 gallons, respectively. If he fills the first tank up to 3/4 full, the second tank with water up to 4/5 of its capacity, and the third tank up to half of its capacity, how many gallons in total are in the tanks?","The capacity of the first tank is 7000 gallons, and if it is filled up to 3/4 full, it carries 3/4*7000 = 5250 gallons.
+When the second tank is filled up to 4/5 of its capacity, it carries 4/5*5000 = <<4/5*5000=4000>>4000 gallons.
+The total amount of water in the first two tanks is 5250+4000 = <<5250+4000=9250>>9250 gallons.
+If Mr. Finnegan fills the third tank with water up to half its capacity, the tank fills up with 1/2*3000 = <<1500=1500>>1500 gallons.
+In total, the three tanks have 9350+1500 = <<9350+1500=10850>>10850 gallons of water.
+#### 10850"
+7444,drop,,280,1,,,,,0,140,,,两周隔天一场共 7 场，每场 5+5+10 分钟。,,"Mark does a gig every other day for 2 weeks.  For each gig, he plays 3 songs.  2 of the songs are 5 minutes long and the last song is twice that long.  How many minutes did he play?","He played 7*2 = <<7*2=14>>14 gigs
+The long song was 5*2=<<5*2=10>>10 minutes
+So all the gigs were 5+5+10=<<5+5+10=20>>20 minutes
+So he played 14*20=140 minutes
+#### 280"
+7457,drop,,400,1,,,,,0,88,,,问 Mark 存款，题干直接给出 88 美元。原解 400 美元属于 Bryan。,,Mark deposited $88 in a bank. Bryan deposited $40 less than five times as much as Mark. How much did Mark deposit in the bank?,"Five times the amount Mark deposited is $88 x 5 = $<<88*5=440>>440.
+So, Mark deposited $440 - $40 = $<<440-40=400>>400.
+#### 400"
+7472,drop,,50,0,,,,,0,41.25,,,Maddie 现在 30×3/4=22.5 岁，15 年后平均年龄为 (30+22.5)÷2+15。,,"At 30, Anika is 4/3 the age of Maddie. What would be their average age in 15 years?","If Anika is 30 now, in 15 years, she'll be 30+15=<<30+15=45>>45 years old.
+At 30, Anika is 4/3 the age of Maddie, meaning Maddie is 4/3*30=<<4/3*30=40>>40 years.
+In 15 years, Maddie will be 40+15=<<40+15=55>>55 years old.
+Their total age in 15 years will be 55+45=<<55+45=100>>100
+Their average age in 15 years will be 100/2=<<100/2=50>>50
+#### 50"

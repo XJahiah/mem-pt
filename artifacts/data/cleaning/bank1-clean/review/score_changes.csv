@@ -1,0 +1,62 @@
+﻿id,action,destination,source_gold,original_correct,clean_correct,clean_accuracy,changed_outputs,change_indices,new_hold,diagnostic_value,example_index,example_pred,reason,reference_check,question,source_solution
+191,rescore,4,96,4,27,0.84375,23,"0,1,2,3,5,6,9,11,12,14,15,16,18,20,21,22,23,24,25,28,29,30,31",0,,,,分别正确列出 64 只鼬和 32 只兔的回答与合计 96 等价。物种对调、只报其中一种均不补分。,(100-3*3*4)+(50-3*3*2),"In a section of the forest, there are 100 weasels and 50 rabbits. Three foxes invade this region and hunt the rodents. Each fox catches an average of 4 weasels and 2 rabbits per week. How many rabbits and weasels will be left after 3 weeks?","3 foxes catch 4 weasels each every week for a total of 3*4 = <<3*4=12>>12 weasels
+12 weasels are caught every week for 3 weeks for a total of 12*3 = <<12*3=36>>36 weasels
+3 foxes catch 2 rabbits each every week for a total of 3*2 = <<3*2=6>>6 rabbits
+6 rabbits are caught every week for 3 weeks for a total of 6*3 = <<6*3=18>>18 rabbits
+There were originally 100 weasels so now there are 100-36 = <<100-36=64>>64 weasels left
+There were originally 50 rabbits so now there are 50-18 = <<50-18=32>>32 rabbits left
+There are 64+32 = <<64+32=96>>96 weasels and rabbits left
+#### 96"
+218,rescore,4,350,1,32,1.0,31,"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,30,31",0,,,,核对货币单位，3.50 美元折合 350 美分。,6*5+8*25+12*10,"Ravi has some coins. He has 2 more quarters than nickels and 4 more dimes than quarters. If he has 6 nickels, how much money does he have?","Ravi has 6 + 2 = <<6+2=8>>8 quarters.
+He has also 8 + 4 = <<8+4=12>>12 dimes.
+A nickel is worth 5 cents so Ravi's nickels amount to 6 x 5 = <<6*5=30>>30 cents.
+A quarter is worth 25 cents so his quarters amount to 8 x 25 = <<8*25=200>>200 cents.
+A dime is worth 10 cents so his dimes amount to 12 x 10 = <<12*10=120>>120 cents.
+therefore, Ravi has 30 + 200 + 120 = <<30+200+120=350>>350 cents.
+#### 350"
+229,rescore,4,15,2,32,1.0,30,"0,1,2,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,26,27,28,29,30,31",0,,,,按题设每段 25 英尺，375 英尺和 15 段等价。,1000*(1-1/4)/2/25,Jan buys 1000 feet of cable.  She splits it up into 25-foot sections.  She gives 1/4 of that to a friend.  She then puts half of the rest in storage. How much does she keep on hand?,"She gets 1000/25=<<1000/25=40>>40 sections
+She gives away 40/4=<<40/4=10>>10 sections
+So she keeps 40-10=<<40-10=30>>30 sections
+She keeps 30/2=<<30/2=15>>15 sections on hand
+#### 15"
+402,rescore,4,192000000,5,31,0.96875,26,"0,1,2,3,4,6,7,8,9,10,11,13,14,15,16,17,19,20,21,22,24,25,26,27,29,31",0,,,,核对金额单位，192 million 等于 192000000。,(120*3.5*0.6-60)*1000000,"A new movie gets released and makes $120 million in the box office for its opening weekend.  It ends up making 3.5 times that much during its entire run.  If the production company gets to keep 60%, how much profit did they make if the movie cost $60 million to produce?","Over the movies run it made 120*3.5=<<120*3.5=420>>420 million
+So the production company made 420,000,000*.6=$<<420000000*.6=252000000>>252,000,000
+So they got a profit of 252,000,000-60,000,000=$<<252000000-60000000=192000000>>192,000,000
+#### 192000000"
+3433,retain,1,8,6,7,0.21875,1,16,0,,18,0,已算出两人分别跑了 7 和 8 英里，随后却用 7 英里作为追赶目标，漏算 1 英里差距。,(56/7-56/8)*8,"Two runners are competing in a 10-mile race.  The first runs at an average pace of 8 minutes per mile, while the second runs at an average pace of 7 minutes per mile.  After 56 minutes, the second runner stops for a drink of water.  For how many minutes could the second runner remain stopped before the first runner catches up with him?","After 56 minutes, the second runner has traveled 56/7 = <<56/7=8>>8 miles.
+Similarly, the first runner has traveled 56/8 = <<56/8=7>>7 miles.
+Therefore, the two runners are 8 - 7 = <<8-7=1>>1 mile apart when the second runner stops.
+Thus, the second runner can stop for a maximum of 8 minutes, which is the amount of time it takes the first runner to travel 1 mile.
+#### 8"
+4121,rescore,4,24,2,29,0.90625,27,"1,2,3,4,6,7,8,9,10,11,12,13,14,15,17,19,20,21,22,23,24,25,27,28,29,30,31",0,,,,沿用原题概率口径，6/25、0.24 和 24% 表示同一概率。,100*(1-0.2)*(1-0.6)*(1-1/4),"Jackson is making pancakes with three ingredients: flour, milk and eggs. 20% of the bottles of milk are spoiled and the rest are fresh. 60% of the eggs are rotten. 1/4 of the cannisters of flour have weevils in them. If Jackson picks a bottle of milk, an egg and a canister of flour at random, what are the odds all three ingredients will be good?","First find the percentage of milk bottles that are fresh: 100% - 20% = 80%
+Then find the percentage of the eggs that aren't rotten: 100% - 60% = 40%
+Then find the fraction of the flour canisters that don't have weevils: 1 - 1/4 = 3/4
+Divide the numerator of this fraction by the denominator and multiply by 100% to convert from a fraction to a percent: 3 / 4 * 100% = 75%
+Then multiply the probability that each ingredient is good to find the probability they all are: 75% * 80% * 40% = 24%
+#### 24"
+5521,rescore,3,2,1,21,0.65625,20,"0,3,4,12,13,14,15,16,17,18,19,21,22,23,24,25,28,29,30,31",0,,,,按时间核对凌晨 2 点。正文与末行冲突的回答不补分，也不作为失败证据。,6-1-15/60-2-30/60-15/60,"It takes 1 hour for refrigerated dough to come to room temperature.  It takes 15 minutes to shape the dough and 2 hours to proof.  The bread takes 30 minutes to bake and 15 minutes to cool.  If the bakery opens at 6:00 am, what is the latest time the head baker can make it to the store to start working?","It takes 1 hour to bring the dough to room temp and 2 hours to proof the dough so that's 1+2 = <<1+2=3>>3 hours
+It takes 15 minutes to shape the dough, 30 minutes to bake and another 15 minutes to cool for a total of 15+30+15 = <<15+30+15=60>>60 minutes
+There are 60 minutes in 1 hour so that takes him 60/60 = <<60/60=1>>1 hour
+In total it takes 3+1 = <<3+1=4>>4 hours from start to finish to make the bread
+If the bakery opens at 6:00 am and it takes 4 hours to prep then the latest the head baker can show up is 6-4 = <<6-4=2>>2:00 am
+#### 2"
+5597,rescore,4,7,0,28,0.875,28,"0,1,2,3,4,5,6,7,8,10,12,13,14,15,16,17,18,19,20,21,22,23,24,26,27,28,30,31",0,,,,核对下午时段、小时和分钟，7:00 pm 表示晚上 7 点。,4+(30+30+10+20+90)/60,"Jasmine gets off of work at 4:00 pm.  After that, it will take her 30 minutes to commute home, 30 minutes to grocery shop, 10 minutes to pick up the dry cleaning, 20 minutes to pick up the dog from the groomers and 90 minutes to cook dinner when she returns home.  What time will she eat dinner?","Her errands include a 30 min commute and 30 min grocery shopping, 10 min for dry cleaning and 20 min to grab the dog for a total of 30+30+10+20 = <<30+30+10+20=90>>90 minutes
+Her errands took 90 minutes and she has another 90 minutes of cooking for a total of 90+90 = <<90+90=180>>180 minutes of chores/errands
+60 minutes are in 1 hour and she has 180 minutes of work so that's 180/60 = <<180/60=3>>3 hours
+She is off of work at 4:00 pm and has 3 hours of errands/chores so she won't be able to eat until 4+3 = 7:00 pm
+#### 7"
+6272,rescore,4,25,0,32,1.0,32,"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31",0,,,,1/4、0.25 与 25% 是同一概率。,100*3/(5+3+4),"There are 5 green candies, 3 blue candies, and 4 red candies in a bag. If Violet randomly picks a candy from the bag, how likely is it that it's blue?","The total of candies is 5 + 3 + 4 = <<5+3+4=12>>12 candies.
+The probability of a candy being blue is (3/12) * 100% = 25%.
+#### 25"
+6963,rescore,4,25,7,32,1.0,25,"0,1,4,6,7,8,9,13,14,15,16,17,18,19,21,22,23,24,25,26,27,28,29,30,31",0,,,,识别数字后的欧元符号，25€ 也应提取为 25。,50-5-3-17,"Leila went to the supermarket to buy food for the Christmas party. She bought apples for 5€, sugar for 3€ and carrots for 17€. She paid with a 50€ bill. How much money does the saleswoman return to her?","To find out how much the saleswoman should give her back, we have to find out first how much she spent. She bought apples for 5€, sugar for 3€ and carrots for 17€, so she spent 5€ + 3€ +17€ = <<5+3+17=25>>25€.
+She pays 50€ and the saleswoman must keep 25€, so the seller must give her back 50€ - 25€ = <<50-25=25>>25€
+#### 25"
+7002,rescore,4,10,0,28,0.875,28,"1,2,3,4,5,6,7,8,9,10,11,13,14,15,16,17,18,19,20,22,23,24,25,27,28,29,30,31",0,,,,识别上午 10 点的时分表达，下午或分钟不同不算正确。,18-2*16*15/60,Liz roasts 2 16 pounds turkeys every Thanksgiving.  She can only roast them 1 at a time because she has a small oven.  She roasts each turkey for 15 minutes per pound.  If dinner is served at 6:00 pm what is the latest time she can start roasting the turkeys?,"She bakes a turkey for 15 minutes a pound and the turkey is 16 pounds so it takes 15*16 = <<15*16=240>>240 minutes
+She has 2 turkeys to roast and one turkey takes 240 minutes to cook so 2 turkeys will take 2*240 = <<2*240=480>>480 minutes
+There are 60 minutes in an hour and these turkeys will take 480 minutes to cook so that's 480/60 = <<480/60=8>>8 hours
+In military time, 6:00 pm is 18:00 hours (12 hours +6 hours) and it takes 8 hours to cook the turkeys so the latest she can start is 18- 8 = 10:00 am
+#### 10"
+7323,rescore,4,5,0,26,0.8125,26,"0,1,2,3,6,8,9,10,11,12,13,14,15,17,19,20,21,22,24,25,26,27,28,29,30,31",0,,,,按下午时段核对出发时间，5:00 pm 表示下午 5 点。,8-2-(45+15)/60,"Amber and Josh are flying to France for vacation.  Their flight leaves at 8:00 pm and as an international flight, it's recommended that they check in 2 hours early.  It will take 45 minutes to drive to the airport and another 15 minutes to park their vehicle and make their way to the terminal.  What is the latest time they can leave their house to make it to the airport in time?","It will take 45 minutes to drive to the airport and 15 minutes to park so that's 45+15 = <<45+15=60>>60 minutes (1 hour)
+They need to check in 2 hours early and it will 1 hour to drive there and park so that's 2+1 = <<2+1=3>>3 hours
+Their flight leaves at 8:00 pm and it will take 3 hours to drive there and check in so the latest they can leave is 8-3 = <<8-3=5>>5:00 pm
+#### 5"

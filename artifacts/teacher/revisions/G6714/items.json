@@ -1,0 +1,24 @@
+{
+  "group_id": "G6714",
+  "items": [
+    {
+      "kind": "contrast_a",
+      "question": "A courier earns a base payment of $4 per standard delivery, twice that amount per priority delivery, and $11 per fragile delivery. Payment is calculated at the end of each day. If the day's total includes at least two fragile deliveries, the standard and priority rates are doubled, and the fragile rate stays fixed; these final rates apply to all deliveries completed that day, regardless of their order. Mira completes three standard deliveries, two priority deliveries, and two fragile deliveries in a day. How much does she earn?",
+      "answer": "The base priority rate is 2 × $4 = $8.\nMira's daily total includes two fragile deliveries, so the doubling condition is met. The standard rate becomes 2 × $4 = $8, and the priority rate becomes 2 × $8 = $16. The fragile rate stays fixed at $11. These rates apply to every delivery in its category that day, regardless of order.\nHer total payment is 3 × $8 + 2 × $16 + 2 × $11 = $24 + $32 + $22 = $78.\n#### 78",
+      "covers": [
+        6714
+      ],
+      "audit": "变化短语为“stays fixed”，对应B的“is also doubled”；除该短语外，两题文字及标点完全相同，数字和数量词顺序一致。日终按全天易碎件总数判定，最终单价追溯适用于全天对应类别。关键算式：优先基础价2×4=8；结算单价为8、16、11；总额3×8+2×16+2×11=78。误用B操作将易碎件也翻倍，得3×8+2×16+2×22=100≠78。验算：78−24−32=22=2×11。"
+    },
+    {
+      "kind": "contrast_b",
+      "question": "A courier earns a base payment of $4 per standard delivery, twice that amount per priority delivery, and $11 per fragile delivery. Payment is calculated at the end of each day. If the day's total includes at least two fragile deliveries, the standard and priority rates are doubled, and the fragile rate is also doubled; these final rates apply to all deliveries completed that day, regardless of their order. Mira completes three standard deliveries, two priority deliveries, and two fragile deliveries in a day. How much does she earn?",
+      "answer": "The base priority rate is 2 × $4 = $8.\nMira's daily total includes two fragile deliveries, so the doubling condition is met. The standard rate becomes 2 × $4 = $8, the priority rate becomes 2 × $8 = $16, and the fragile rate is also doubled to 2 × $11 = $22. These rates apply to every delivery in its category that day, regardless of order.\nHer total payment is 3 × $8 + 2 × $16 + 2 × $22 = $24 + $32 + $44 = $100.\n#### 100",
+      "covers": [
+        6714
+      ],
+      "audit": "变化短语为“is also doubled”，对应A的“stays fixed”；变化短语不含数字或数量词，其余题干完全相同。日终按全天易碎件总数判定，最终单价追溯适用于全天对应类别。关键算式：优先基础价2×4=8；结算单价为8、16、22；总额3×8+2×16+2×22=100。误用A操作保持易碎件单价不变，得3×8+2×16+2×11=78≠100。验算：100−24−32=44=2×22。"
+    }
+  ],
+  "issue": ""
+}

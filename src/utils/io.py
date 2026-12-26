@@ -8,7 +8,11 @@ from pathlib import Path
 from uuid import uuid4
 
 ROOT = Path(__file__).resolve().parents[2]
-DATA = ROOT / "data"
+SNAPSHOT = ROOT / "artifacts"
+# Existing workspaces keep their original input and output directories.
+# A fresh clone reads the portable data and writes new runs outside it.
+PORTABLE = not (ROOT / "data/raw/train.jsonl").is_file() and (SNAPSHOT / "data").is_dir()
+DATA = (SNAPSHOT if PORTABLE else ROOT) / "data"
 RUNS = ROOT / "experiments"
 CONFIG = ROOT / "configs"
 
@@ -88,6 +92,10 @@ def run_dir(name, *, new=False):
     )
     dest = RUNS / name
     check(dest.resolve().parent == RUNS.resolve() and not dest.is_symlink(), "Unsafe path")
+    if PORTABLE and not new and name in load(CONFIG / "history.json"):
+        base = SNAPSHOT / "experiments"
+        dest = base / name
+        check(dest.resolve().parent == base.resolve() and not dest.is_symlink(), "Unsafe path")
     if new:
         check(
             name.casefold() not in {n.casefold() for n in load(CONFIG / "history.json")},

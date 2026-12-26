@@ -1,0 +1,24 @@
+{
+  "group_id": "G404",
+  "items": [
+    {
+      "kind": "contrast_a",
+      "question": "A factory starts the year with no cartons in storage. Its annual planning period runs from January through December. It ships 30 cartons per month from September through December. It produces 80 cartons per month, with production scheduled throughout the annual planning period. No other cartons enter or leave storage. How many cartons are in storage at the end of December?",
+      "answer": "Production is scheduled throughout the annual planning period, so it runs from January through December. Total production is 80 × 12 = 960 cartons.\nShipping runs only from September through December, so total shipments are 30 × 4 = 120 cartons.\nStarting with no cartons, the factory ends with 0 + 960 − 120 = 840 cartons.\n#### 840",
+      "covers": [
+        404
+      ],
+      "audit": "唯一变化短语为“with production scheduled throughout the annual planning period”，表示生产覆盖全年，不受发货期限制。两题其余文字及标点完全相同，数字和数量词一致且顺序相同。关键算式：80×12－30×4＝840。独立分段验算：80×8＋(80－30)×4＝640＋200＝840。误用B的处理，仅累计发货期间产量，得到80×4－30×4＝200，不等于840。"
+    },
+    {
+      "kind": "contrast_b",
+      "question": "A factory starts the year with no cartons in storage. Its annual planning period runs from January through December. It ships 30 cartons per month from September through December. It produces 80 cartons per month, with production restricted to the shipping period. No other cartons enter or leave storage. How many cartons are in storage at the end of December?",
+      "answer": "Production is restricted to the shipping period, so it runs only from September through December. Total production is 80 × 4 = 320 cartons.\nShipping runs from September through December, so total shipments are 30 × 4 = 120 cartons.\nStarting with no cartons, the factory ends with 0 + 320 − 120 = 200 cartons.\n#### 200",
+      "covers": [
+        404
+      ],
+      "audit": "唯一变化短语为“with production restricted to the shipping period”，表示生产也受发货期限制。两题均明确相同的全年范围和发货期，变化短语不含数字。关键算式：80×4－30×4＝200。独立分段验算：发货前库存为0，发货期间净增加(80－30)×4＝200，合计0＋200＝200。误用A的处理，累计全年产量，得到80×12－30×4＝840，不等于200。"
+    }
+  ],
+  "issue": ""
+}

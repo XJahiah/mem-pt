@@ -1,0 +1,24 @@
+{
+  "group_id": "G4876",
+  "items": [
+    {
+      "kind": "contrast_a",
+      "question": "A storage company rents out a storage unit at a daily rental rate of $80. The unit is rented for the entire year. The contract defines calendar-day billing as charging for every actual calendar day and standard-month billing as charging for exactly 30 billable days per month. The company pays $600 in operating costs each month. The year has 365 calendar days and 12 months. The contract uses calendar-day billing. How many dollars of profit does the company make for the year?",
+      "answer": "The contract uses calendar-day billing, and the unit is rented for the entire year, so rental income covers all 365 calendar days: 80 × 365 = $29,200.\nOperating costs are charged monthly, so annual costs are 600 × 12 = $7,200.\nAnnual profit is 29,200 − 7,200 = $22,000.\n#### 22000",
+      "covers": [
+        4876
+      ],
+      "audit": "唯一变化短语：\"calendar-day billing\"（位于最后一个陈述句）；B对应为\"standard-month billing\"。共同题干完整定义两种计费规则，明确全年出租、成本按月。关键式：80×365−600×12=22000。验算：29200÷80=365，7200÷600=12，22000+7200=29200。误用B操作：80×(30×12)−600×12=21600，异于正解。遮住变化短语后两题逐字及标点相同，所有数字和数量词顺序一致。"
+    },
+    {
+      "kind": "contrast_b",
+      "question": "A storage company rents out a storage unit at a daily rental rate of $80. The unit is rented for the entire year. The contract defines calendar-day billing as charging for every actual calendar day and standard-month billing as charging for exactly 30 billable days per month. The company pays $600 in operating costs each month. The year has 365 calendar days and 12 months. The contract uses standard-month billing. How many dollars of profit does the company make for the year?",
+      "answer": "The contract uses standard-month billing, which charges exactly 30 billable days per month. Since the unit is rented for all 12 months, the number of billable days is 30 × 12 = 360.\nAnnual rental income is 80 × 360 = $28,800.\nOperating costs are charged monthly, so annual costs are 600 × 12 = $7,200.\nAnnual profit is 28,800 − 7,200 = $21,600.\n#### 21600",
+      "covers": [
+        4876
+      ],
+      "audit": "唯一变化短语：\"standard-month billing\"（位于最后一个陈述句）；A对应为\"calendar-day billing\"。关键式：80×(30×12)−600×12=21600。360个计费日由合同授权，并非将自然年近似为360天。验算：28800÷80=360=30×12，7200÷600=12，21600+7200=28800。误用A操作：80×365−600×12=22000，异于正解。两题变化短语均不含数字，其余文字、标点及全部数量表达完全相同。"
+    }
+  ],
+  "issue": ""
+}

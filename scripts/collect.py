@@ -16,6 +16,7 @@ from src.evaluation.evaluate import score
 def collect(name):
     dest = run_dir(name, new=True)
     check(not dest.exists(), "Target already exists")
+    RUNS.mkdir(parents=True, exist_ok=True)
     remote = (
         "cd ~/gsm8k32/experiments/"
         + name

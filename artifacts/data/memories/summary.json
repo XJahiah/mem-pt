@@ -1,0 +1,70 @@
+{
+  "model": "gpt-6.1-sol",
+  "student": "Qwen2.5-3B-Instruct",
+  "prompt_sha256": "32660cdb7f7a0fba621e45c90cf6d25addb2b41bf3e76fe93db1d40a8092ddb9",
+  "tasks": 76,
+  "rollouts": 2432,
+  "hits": 235,
+  "zero_hit_tasks": 14,
+  "unusable": 26,
+  "patterns": 417,
+  "patterns_per_task": {
+    "1": 3,
+    "2": 7,
+    "3": 10,
+    "4": 8,
+    "5": 6,
+    "6": 11,
+    "7": 20,
+    "8": 4,
+    "9": 4,
+    "11": 2,
+    "12": 1
+  },
+  "languages": {
+    "中文": 76
+  },
+  "note_counts": {
+    "泛化性检查": 10,
+    "不可用回答": 12
+  },
+  "notes_by_task": 21,
+  "length_corrections": [],
+  "returned_responses": 76,
+  "response_statuses": {
+    "completed": 76
+  },
+  "multiple_returned_responses": [],
+  "streamed_ids": [
+    2000,
+    2990,
+    6405,
+    6575,
+    6714
+  ],
+  "usage_scope": "Saved replies only. Disconnected attempts without a usage report are excluded.",
+  "all_response_usage": {
+    "input_tokens": 1238234,
+    "output_tokens": 182627,
+    "total_tokens": 1420861,
+    "cached_input_tokens": 144602,
+    "reasoning_tokens": 51733,
+    "cache_write_tokens": 1093404,
+    "cache_12h_writes": 0
+  },
+  "price_source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
+  "prices_usd_per_million": {
+    "input": 2,
+    "output": 10,
+    "cached_input": 0.1,
+    "write_30m": 2.5,
+    "write_12h": 5
+  },
+  "approximate_standard_usd": 4.5747,
+  "new_tasks_usd": 4.51284,
+  "new_tasks": 75,
+  "reused_ids": [
+    15
+  ],
+  "memory_sha256": "b0dc14d52f000bdadb6a0cee8a1b93a6bca7c9df53df37eaa6a07a3983fb2787"
+}

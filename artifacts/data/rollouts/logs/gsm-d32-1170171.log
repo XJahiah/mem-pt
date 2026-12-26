@@ -1,0 +1,104 @@
+name, driver_version
+NVIDIA H100 80GB HBM3, 610.43.02
+INFO 12-20 16:19:31 [__init__.py:244] Automatically detected platform cuda.
+INFO 12-20 16:19:49 [config.py:823] This model supports multiple tasks: {'generate', 'classify', 'reward', 'embed', 'score'}. Defaulting to 'generate'.
+INFO 12-20 16:19:49 [config.py:2195] Chunked prefill is enabled with max_num_batched_tokens=16384.
+WARNING 12-20 16:19:49 [cuda.py:91] To see benefits of async output processing, enable CUDA graph. Since, enforce-eager is enabled, async output processor cannot be used
+INFO 12-20 16:19:51 [core.py:455] Waiting for init message from front-end.
+INFO 12-20 16:19:51 [core.py:70] Initializing a V1 LLM engine (v0.9.1) with config: model='../mem-pt2/assets/base_model', speculative_config=None, tokenizer='../mem-pt2/assets/base_model', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config={}, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=2048, download_dir=None, load_format=LoadFormat.AUTO, tensor_parallel_size=1, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=True, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_backend=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=42, served_model_name=../mem-pt2/assets/base_model, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=False, pooler_config=None, compilation_config={"level":0,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":[],"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"use_cudagraph":true,"cudagraph_num_of_warmups":0,"cudagraph_capture_sizes":[],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"max_capture_size":0,"local_cache_dir":null}
+WARNING 12-20 16:19:52 [utils.py:2737] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x7fd118637a70>
+INFO 12-20 16:19:53 [parallel_state.py:1065] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+WARNING 12-20 16:19:53 [topk_topp_sampler.py:59] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+INFO 12-20 16:19:54 [gpu_model_runner.py:1595] Starting to load model ../mem-pt2/assets/base_model...
+INFO 12-20 16:19:54 [gpu_model_runner.py:1600] Loading model from scratch...
+INFO 12-20 16:19:54 [cuda.py:252] Using Flash Attention backend on V1 engine.
+Loading safetensors checkpoint shards:   0% Completed | 0/2 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:  50% Completed | 1/2 [00:00<00:00,  1.55it/s]
+Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:01<00:00,  1.70it/s]
+Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:01<00:00,  1.68it/s]
+
+INFO 12-20 16:19:55 [default_loader.py:272] Loading weights took 1.30 seconds
+INFO 12-20 16:19:56 [gpu_model_runner.py:1624] Model loading took 5.7916 GiB and 1.488310 seconds
+INFO 12-20 16:19:57 [gpu_worker.py:227] Available KV cache memory: 58.55 GiB
+INFO 12-20 16:19:57 [kv_cache_utils.py:715] GPU KV cache size: 1,705,520 tokens
+INFO 12-20 16:19:57 [kv_cache_utils.py:719] Maximum concurrency for 2,048 tokens per request: 832.77x
+INFO 12-20 16:19:57 [core.py:171] init engine (profile, create kv cache, warmup model) took 1.64 seconds
+train 0 32 32 seconds 23.66
+{'questions': 32, 'complete': False, 'total': 1024, 'correct': 944, 'accuracy': 0.921875, 'strict_accuracy': 0.73828125, 'missing': 6, 'truncated': 1, 'histogram': {6: 1, 24: 3, 26: 1, 27: 1, 28: 1, 29: 2, 30: 3, 31: 3, 32: 17}, 'groups': {'[0,25)': 1, '[25,50)': 0, '[50,75)': 0, '[75,100]': 31}}
+train 32 32 32 seconds 21.19
+train 64 32 32 seconds 20.83
+train 96 32 32 seconds 22.44
+train 128 32 32 seconds 20.83
+train 160 32 32 seconds 24.94
+train 192 32 32 seconds 25.24
+train 224 32 32 seconds 22.12
+train 256 32 32 seconds 22.05
+train 288 32 32 seconds 23.86
+train 320 32 32 seconds 23.02
+train 352 32 32 seconds 20.6
+train 384 32 32 seconds 24.82
+train 416 32 32 seconds 19.99
+train 448 32 32 seconds 23.13
+train 480 32 32 seconds 22.18
+train 512 32 32 seconds 20.5
+train 544 32 32 seconds 23.6
+train 576 32 32 seconds 20.59
+train 608 32 32 seconds 21.69
+train 640 32 32 seconds 21.15
+train 672 32 32 seconds 17.97
+train 704 32 32 seconds 20.43
+train 736 32 32 seconds 19.5
+train 768 32 32 seconds 20.81
+train 800 32 32 seconds 17.81
+train 832 32 32 seconds 19.93
+train 864 32 32 seconds 19.73
+train 896 32 32 seconds 20.18
+train 928 32 32 seconds 20.0
+train 960 32 32 seconds 22.15
+train 992 32 32 seconds 20.58
+train 1024 32 32 seconds 19.63
+train 1056 32 32 seconds 20.14
+train 1088 32 32 seconds 21.64
+train 1120 32 32 seconds 19.85
+train 1152 32 32 seconds 21.09
+train 1184 32 32 seconds 22.07
+train 1216 32 32 seconds 25.73
+train 1248 32 32 seconds 22.31
+train 1280 32 32 seconds 21.32
+train 1312 32 32 seconds 19.72
+train 1344 32 32 seconds 21.8
+train 1376 32 32 seconds 22.26
+train 1408 32 32 seconds 20.08
+train 1440 32 32 seconds 20.89
+train 1472 32 32 seconds 18.88
+train 1504 32 32 seconds 20.45
+train 1536 32 32 seconds 24.86
+train 1568 32 32 seconds 21.26
+train 1600 32 32 seconds 21.09
+train 1632 32 32 seconds 18.5
+train 1664 32 32 seconds 22.82
+train 1696 32 32 seconds 20.92
+train 1728 32 32 seconds 20.3
+train 1760 32 32 seconds 19.61
+train 1792 32 32 seconds 19.87
+train 1824 32 32 seconds 22.73
+train 1856 32 32 seconds 21.11
+train 1888 32 32 seconds 22.0
+train 1920 32 32 seconds 20.68
+train 1952 32 32 seconds 20.92
+train 1984 32 32 seconds 20.24
+train 2016 32 32 seconds 23.07
+train 2048 32 32 seconds 21.71
+train 2080 32 32 seconds 20.13
+train 2112 32 32 seconds 23.43
+train 2144 32 32 seconds 19.63
+train 2176 32 32 seconds 22.6
+train 2208 32 32 seconds 18.98
+train 2240 32 32 seconds 24.0
+train 2272 32 32 seconds 21.54
+train 2304 32 32 seconds 20.98
+train 2336 32 32 seconds 21.92
+train 2368 32 32 seconds 19.63
+train 2400 32 32 seconds 24.03
+Checkpoint before Slurm deadline
+{'questions': 2432, 'complete': False, 'total': 77824, 'correct': 70867, 'accuracy': 0.9106059827302632, 'strict_accuracy': 0.7330900493421053, 'missing': 646, 'truncated': 33, 'histogram': {0: 18, 1: 16, 2: 6, 3: 7, 4: 6, 5: 6, 6: 5, 7: 5, 8: 8, 9: 9, 10: 9, 11: 5, 12: 7, 13: 7, 14: 9, 15: 15, 16: 11, 17: 13, 18: 14, 19: 20, 20: 14, 21: 18, 22: 10, 23: 22, 24: 22, 25: 37, 26: 31, 27: 49, 28: 63, 29: 82, 30: 165, 31: 340, 32: 1383}, 'groups': {'[0,25)': 69, '[25,50)': 69, '[50,75)': 122, '[75,100]': 2172}}

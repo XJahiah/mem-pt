@@ -1,0 +1,56 @@
+{
+  "experiment": "exp1",
+  "slurm_job": "1200770",
+  "model_path": "Qwen/Qwen2.5-3B-Instruct",
+  "model_config_sha256": "eed00b17e22553979d090fa492e587e92885e328914c8e0b0b78f0a0d3576b3b",
+  "dataset": {
+    "counts": {
+      "synthetic": 325,
+      "bank2": 132,
+      "bank3": 270
+    },
+    "n": 727,
+    "sha256": "df212bd5fed8b27eda4dcaa6e1d824f70b128673e5dad392ae398d5912a96234"
+  },
+  "config": {
+    "model": "Qwen2.5-3B-Instruct",
+    "rank": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "targets": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "epochs": 2,
+    "micro": 4,
+    "accum": 4,
+    "max_length": 2048,
+    "seed": 42,
+    "lr": 0.0001,
+    "weight_decay": 0.01,
+    "warmup": 0.05,
+    "clip": 1.0,
+    "precision": "bfloat16",
+    "gradient_checkpointing": true,
+    "packing": false,
+    "loss": "assistant_only",
+    "optimizer": "AdamW",
+    "schedule": "cosine"
+  },
+  "python": "3.12.11 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:09:17) [GCC 11.2.0]",
+  "torch": "2.7.0+cu126",
+  "peft": "0.15.2",
+  "transformers": "4.53.1",
+  "device": "NVIDIA H100 80GB HBM3",
+  "init_sha256": "1c99299ad693fe73e137711abf98238ae6b98b760873d4554b01806773c99fb9",
+  "trainable": 29933568,
+  "steps": 92,
+  "warmup_steps": 5,
+  "max_length": 435,
+  "assistant_tokens_per_epoch": 77827
+}

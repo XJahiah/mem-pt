@@ -1,0 +1,24 @@
+{
+  "group_id": "G5289",
+  "items": [
+    {
+      "kind": "contrast_a",
+      "question": "A recycling center runs a metal collection project for 8 weeks. Its report lists a weight of 600 pounds. The reported weight is the average weekly weight. The collection amount is the same each week. The center sells all the metal collected during the project for $40 per ton, and one ton equals 2,000 pounds. How much money does the center receive?",
+      "answer": "The reported 600 pounds is the average weekly weight. The project lasts 8 weeks, so the total weight is 600 × 8 = 4,800 pounds.\nThe total weight in tons is 4,800 ÷ 2,000 = 2.4 tons.\nThe center receives 2.4 × 40 = $96.\n#### 96",
+      "covers": [
+        5289
+      ],
+      "audit": "变化短语：\"the average weekly weight\"，表示周均重量，须乘项目周数。关键算式：600×8÷2000×40=96。独立复算：每周收入600÷2000×40=12美元，项目收入12×8=96美元。误用B的操作，直接将600磅作为项目总重量，得到600÷2000×40=12美元，与96不同。周数翻倍时，总重量和收入均翻倍。两题仅所摘录短语不同，其余文字及标点完全相同；数词及顺序一致。"
+    },
+    {
+      "kind": "contrast_b",
+      "question": "A recycling center runs a metal collection project for 8 weeks. Its report lists a weight of 600 pounds. The reported weight is the total project weight. The collection amount is the same each week. The center sells all the metal collected during the project for $40 per ton, and one ton equals 2,000 pounds. How much money does the center receive?",
+      "answer": "The reported 600 pounds is the total project weight, so it already includes the metal collected during all 8 weeks.\nThe total weight in tons is 600 ÷ 2,000 = 0.3 tons.\nThe center receives 0.3 × 40 = $12.\n#### 12",
+      "covers": [
+        5289
+      ],
+      "audit": "变化短语：\"the total project weight\"，表示项目总重量，直接换算并计价。关键算式：600÷2000×40=12。独立复算：每周600÷8=75磅，每周收入75÷2000×40=1.5美元，项目收入1.5×8=12美元。误用A的操作，将600磅再乘8，得到600×8÷2000×40=96美元，与12不同。两题条件充分、答案唯一；变化短语不含数字，所有阿拉伯数字和数量词均相同且顺序一致。"
+    }
+  ],
+  "issue": ""
+}

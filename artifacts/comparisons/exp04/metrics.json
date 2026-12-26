@@ -1,0 +1,116 @@
+{
+  "models": {
+    "base": {
+      "n": 1319,
+      "hits": 1129,
+      "original_hits": 940,
+      "accuracy": 0.8559514783927218,
+      "missing": 5,
+      "truncated": 2,
+      "mean_tokens": 288.69522365428355,
+      "median_tokens": 273
+    },
+    "high": {
+      "n": 1319,
+      "hits": 885,
+      "original_hits": 884,
+      "accuracy": 0.6709628506444276,
+      "missing": 3,
+      "truncated": 0,
+      "mean_tokens": 94.27369219105383,
+      "median_tokens": 86,
+      "lr": 0.0001,
+      "train_job": "1203621",
+      "eval_job": "1203622",
+      "train_n": 7473,
+      "train_steps": 936,
+      "losses": [
+        0.39084384030325126,
+        0.28595717226558676
+      ],
+      "target_tokens_per_sample": 91.27766626522147,
+      "peak_GiB": 10.05,
+      "adapter": "77f76bb169120578bbf286484a0338735ac9b5adcb88ebbd6ae395eb33d9830c"
+    },
+    "full": {
+      "n": 1319,
+      "hits": 918,
+      "original_hits": 918,
+      "accuracy": 0.6959818043972706,
+      "missing": 10,
+      "truncated": 4,
+      "mean_tokens": 95.78695981804397,
+      "median_tokens": 86,
+      "lr": 1e-05,
+      "train_job": "1203862",
+      "eval_job": "1203863",
+      "train_n": 7473,
+      "train_steps": 936,
+      "losses": [
+        0.4265045587192724,
+        0.37178800096674275
+      ],
+      "target_tokens_per_sample": 91.27766626522147,
+      "peak_GiB": 10.05,
+      "adapter": "1b7ff7cb87010e46f59faa3b95d46d08261dcd08622520e42e9f8e98ad04ef9d"
+    }
+  },
+  "paired": {
+    "base_to_high": {
+      "gains": 52,
+      "losses": 296,
+      "retained": 833,
+      "both_wrong": 138,
+      "delta_pp": -18.498862774829416,
+      "mcnemar_exact_two_sided": 1.3744898048609018e-42
+    },
+    "base_to_full": {
+      "gains": 55,
+      "losses": 266,
+      "retained": 863,
+      "both_wrong": 135,
+      "delta_pp": -15.99696739954511,
+      "mcnemar_exact_two_sided": 2.4573100120239103e-34
+    },
+    "high_to_full": {
+      "gains": 135,
+      "losses": 102,
+      "retained": 783,
+      "both_wrong": 299,
+      "delta_pp": 2.5018953752843065,
+      "mcnemar_exact_two_sided": 0.03742808545141041
+    }
+  },
+  "by_reference_lines": {
+    "2": {
+      "n": 326,
+      "base": 305,
+      "high": 265,
+      "full": 276
+    },
+    "3-4": {
+      "n": 668,
+      "base": 568,
+      "high": 450,
+      "full": 461
+    },
+    "5+": {
+      "n": 325,
+      "base": 256,
+      "high": 170,
+      "full": 181
+    }
+  },
+  "previous_regressions": {
+    "n": 296,
+    "base": 296,
+    "high": 0,
+    "full": 114
+  },
+  "previous_both_wrong": {
+    "n": 138,
+    "base": 0,
+    "high": 0,
+    "full": 21
+  }
+}

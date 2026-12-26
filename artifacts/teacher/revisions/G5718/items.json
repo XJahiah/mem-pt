@@ -1,0 +1,24 @@
+{
+  "group_id": "G5718",
+  "items": [
+    {
+      "kind": "contrast_a",
+      "question": "During the period from Monday through Sunday, Maya waters her garden each day from Monday through Saturday, and she also waters on Sunday. She uses 2 liters each watering day. On Saturday, she uses 4 liters instead of 2 liters. She starts with 30 liters in a barrel and adds no more water. How many liters of water are left after this period?",
+      "answer": "Maya waters from Monday through Saturday and also on Sunday, so she waters on 7 days altogether.\nSaturday has a special amount, leaving 7 - 1 = 6 ordinary watering days.\nThe ordinary days use 6 × 2 = 12 liters. Including Saturday, she uses 12 + 4 = 16 liters.\nShe has 30 - 16 = 14 liters left.\n#### 14",
+      "covers": [
+        5718
+      ],
+      "audit": "变化短语为“she also waters on Sunday”。周日属于浇水日，关键算式：30－[(7－1)×2＋4]＝14。日期覆盖：6个普通日＋1个特殊日＝7天；余量验算：14＋16＝30。若误用B的操作、排除周日，则30－[(6－1)×2＋4]＝16，与正解14不同。两题仅替换所摘录的条件短语，其他文字及标点完全相同，所有阿拉伯数字和数量词相同且顺序一致。"
+    },
+    {
+      "kind": "contrast_b",
+      "question": "During the period from Monday through Sunday, Maya waters her garden each day from Monday through Saturday, and she does not water on Sunday. She uses 2 liters each watering day. On Saturday, she uses 4 liters instead of 2 liters. She starts with 30 liters in a barrel and adds no more water. How many liters of water are left after this period?",
+      "answer": "Maya waters from Monday through Saturday but does not water on Sunday, so she waters on 6 days altogether.\nSaturday has a special amount, leaving 6 - 1 = 5 ordinary watering days.\nThe ordinary days use 5 × 2 = 10 liters. Including Saturday, she uses 10 + 4 = 14 liters.\nShe has 30 - 14 = 16 liters left.\n#### 16",
+      "covers": [
+        5718
+      ],
+      "audit": "变化短语为“she does not water on Sunday”。题目明确排除周日浇水，关键算式：30－[(6－1)×2＋4]＝16。日期覆盖：5个普通日＋1个特殊日＋1个明确不浇水日＝7天；余量验算：16＋14＝30。若误用A的操作、计入周日，则30－[(7－1)×2＋4]＝14，与正解16不同。两题变化短语均不含数字，周一至周日的观察期和周六例外规定保持不变。"
+    }
+  ],
+  "issue": ""
+}

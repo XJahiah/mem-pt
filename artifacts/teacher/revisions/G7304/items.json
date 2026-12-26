@@ -1,0 +1,24 @@
+{
+  "group_id": "G7304",
+  "items": [
+    {
+      "kind": "contrast_a",
+      "question": "A tank contains 960 liters of water. An auxiliary pump removes 8 liters per day during the first 5 days only. The main pump starts at the beginning of this period and removes 40 liters per day until the tank is empty. No water enters the tank. How many days does it take to empty the tank?",
+      "answer": "The main pump starts at the beginning of the auxiliary pump's operating period, so both pumps run during the first 5 days.\nTheir combined rate is 40 + 8 = 48 liters per day, so they remove 48 × 5 = 240 liters during that period.\nThe water remaining is 960 − 240 = 720 liters.\nOnly the main pump runs afterward, so it needs another 720 ÷ 40 = 18 days.\nThe total time is 5 + 18 = 23 days.\n#### 23",
+      "covers": [
+        7304
+      ],
+      "audit": "唯一变化短语为“at the beginning of this period”，与B的“at the end of this period”对照；其余题干及标点完全相同，数字依次均为960、8、5、40。前段排出(40＋8)×5＝240升，尚余720升，故确实需要后续阶段。关键算式：5＋[960−(40＋8)×5]÷40＝23。验算：40×23＋8×5＝960。误用B的前段仅辅助泵运行的操作，得到5＋(960−8×5)÷40＝28，与正解不同。"
+    },
+    {
+      "kind": "contrast_b",
+      "question": "A tank contains 960 liters of water. An auxiliary pump removes 8 liters per day during the first 5 days only. The main pump starts at the end of this period and removes 40 liters per day until the tank is empty. No water enters the tank. How many days does it take to empty the tank?",
+      "answer": "The main pump starts at the end of the auxiliary pump's operating period, so only the auxiliary pump runs during the first 5 days.\nIt removes 8 × 5 = 40 liters during that period.\nThe water remaining is 960 − 40 = 920 liters.\nThe main pump then needs 920 ÷ 40 = 23 days to remove the remaining water.\nThose 23 days follow the initial 5 days, so the total time is 5 + 23 = 28 days.\n#### 28",
+      "covers": [
+        7304
+      ],
+      "audit": "唯一变化短语为“at the end of this period”，与A的“at the beginning of this period”对照；其余题干及标点完全相同，数字依次均为960、8、5、40。前段排出8×5＝40升，尚余920升，故确实需要后续阶段。关键算式：5＋(960−8×5)÷40＝28。验算：8×5＋40×(28−5)＝960。误用A的前段两泵并行操作，得到5＋[960−(40＋8)×5]÷40＝23，与正解不同。"
+    }
+  ],
+  "issue": ""
+}
