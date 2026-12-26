@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>GSM8K · 历史实验对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7fb;color:#183146;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1220px;margin:auto;padding:28px 3vw}h1{font-size:26px;margin:2px 0}h2{font-size:19px;margin:0 0 6px}
+small,footer{color:#526679}b,.good{color:#006958}.bad{color:#b13227}
+section,article{background:white;padding:17px 20px;border:1px solid #dae4ec;border-radius:12px;overflow:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;text-align:right;white-space:nowrap}td,th{padding:9px;border-bottom:1px solid #ecf1f6}
+td:first-child,th:first-child{text-align:left}th{color:#51677b;font-weight:600;font-size:14px}
+.accuracy{display:flex;align-items:center;gap:10px;justify-content:flex-end}
+.bar{width:12vw;max-width:160px;height:9px;background:#eef4f9;border-radius:3px}
+.bar i{display:block;height:100%;border-radius:3px;background:#1e8278}tbody tr:first-child i{background:#3a67a4}
+nav,.actions{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin:10px 0}
+button,select,input{font:inherit;background:white;border-radius:6px;border:1px solid #bccddb;color:inherit;padding:5px 9px;max-width:100%}
+button,select,summary{cursor:pointer}button:disabled{opacity:.45}summary{color:#006958}#pair{color:#124f51;font-weight:600}
+#answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+article{margin:0;overflow-wrap:anywhere}p,pre{white-space:pre-wrap;overflow-wrap:anywhere;font:16px/1.55 "Segoe UI",Arial,sans-serif}
+footer{margin:15px 0}input{min-width:130px;flex:1}
+@media(max-width:720px){#answers{grid-template-columns:1fr}section,article{padding:12px}h1{font-size:22px}}
+</style>
+<main>
+<b>MEM-PT　 /　 Qwen2.5-3B-Instruct</b><h1>GSM8K 实验对照</h1>
+<small>1,319 道测试题 · 每题贪心生成一次 · 所有回答按相同规则复核</small>
+<section><table><thead><tr><th>实验</th><th>训练题数</th><th>学习率</th><th>答对</th><th>平均输出 token</th><th>准确率</th></tr></thead><tbody id="table"></tbody></table></section>
+<section><h2>对比两组回答</h2>
+<nav>从<select id="before" aria-label="参照实验"></select>到<select id="after" aria-label="目标实验"></select></nav>
+<div id="pair"></div>
+<div class="actions"><select id="filter" aria-label="筛选结果"><option>全部</option><option>错转对</option><option>对转错</option><option>都答对</option><option>都答错</option></select>
+<input type="search" id="search" placeholder="题号或英文关键词" aria-label="搜索">
+<button id="prev">上一题</button><span id="pos"></span><button id="next">下一题</button></div>
+<div id="question"></div></section>
+<div id="answers"></div>
+<footer>题号从 0 开始。分数仅衡量最终数值。Exp01、Exp02 使用 325 道合成题及不同组合的清洗后原题，Exp03、Exp04 使用全部原题。每组 LoRA 固定使用最后一轮权重。</footer>
+</main>
+<script type="application/json" id="payload">REPORT_DATA</script>
+<script>
+const $=k=>document.getElementById(k),{models,rows}=JSON.parse($('payload').textContent),names=Object.keys(models)
+function add(parent,tag,text='',cls=''){const e=document.createElement(tag);e.textContent=text;e.className=cls;parent.append(e);return e}
+for(const key of names){
+ const r=models[key],tr=add($('table'),'tr')
+ for(const value of [key,r.train_n.toLocaleString('en-US'),r.lr?r.lr.toExponential(0):'—',r.correct,r.mean_tokens.toFixed(1)])add(tr,'td',value)
+ const td=add(tr,'td','','accuracy'),bar=add(td,'div','','bar')
+ add(bar,'i').style.width=r.accuracy*100+'%';add(td,'b',(100*r.accuracy).toFixed(2)+'%')
+ for(const id of ['before','after'])add($(id),'option',key)
+}
+$('before').selectedIndex=names.length-2;$('after').selectedIndex=names.length-1
+let chosen=[],pos=0,a,b
+function show(){
+ $('pos').textContent=(chosen.length?pos+1:0)+' / '+chosen.length
+ $('prev').disabled=pos===0;$('next').disabled=pos+1>=chosen.length
+ const q=$('question'),panel=$('answers');q.replaceChildren();panel.replaceChildren()
+ if(!chosen.length){q.textContent='没有符合条件的题目';return}
+ const [id,text,solution,gold,answers]=chosen[pos]
+ add(q,'b','测试题 #'+id+'　·　标答 '+gold);add(q,'p',text)
+ const d=add(q,'details');add(d,'summary','查看参考解');add(d,'pre',solution)
+ for(const idx of [a,b]){
+  const [ok,ans,raw,n]=answers[idx],card=add(panel,'article')
+  add(card,'h2',names[idx]);add(card,'strong',(ok?'正确':'错误')+'　'+ans,ok?'good':'bad')
+  add(card,'small','　'+n+' token');add(card,'p',raw)
+ }
+}
+function refresh(){
+ a=$('before').selectedIndex;b=$('after').selectedIndex
+ const f=$('filter').selectedIndex,s=$('search').value.trim().toLowerCase()
+ const codes=rows.map(r=>{const x=r[4][a][0],y=r[4][b][0];return x?(y?3:2):(y?1:4)})
+ const gain=codes.filter(v=>v===1).length,loss=codes.filter(v=>v===2).length
+ $('pair').textContent='错转对 '+gain+' 题　 ·　对转错 '+loss+' 题　 ·　净变化 '+(gain>=loss?'+':'')+(gain-loss)+' 题'
+ chosen=rows.filter((r,i)=>(!f||codes[i]===f)&&(!s||(/^[0-9]+$/.test(s)?+s===r[0]:r[1].toLowerCase().includes(s))))
+ pos=0;show()
+}
+for(const id of ['before','after','filter'])$(id).onchange=refresh
+$('search').oninput=refresh
+$('prev').onclick=()=>{if(pos){pos--;show()}}
+$('next').onclick=()=>{if(pos+1<chosen.length){pos++;show()}}
+refresh()
+</script></html>

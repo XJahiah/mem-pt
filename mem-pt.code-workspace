@@ -1,0 +1,67 @@
+{
+  "folders": [
+    {
+      "name": "mem-pt · GSM8K",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "files.encoding": "utf8",
+    "files.exclude": {
+      "bank1-audit": true,
+      "bank1-clean": true,
+      "bank1-memory": true,
+      "bank1-openai": true,
+      "bank1-sft-design": true,
+      "bank1-sol": true,
+      "bank1-sol-preview": true,
+      "bank23-clean": true,
+      "Bank1-memory-v1.zip": true,
+      "debug1170107": true,
+      "gsm8k-lora": true,
+      "gsm8k-lora-full": true,
+      "gsm8k-lora-full-lr1e5": true,
+      "gsm8k32-results": true,
+      "train.jsonl": true,
+      "test.jsonl": true,
+      "audit_test.py": true,
+      "run.py": true,
+      "job.sh": true,
+      "session.sh": true,
+      "status.ps1": true,
+      "preview_rollouts.py": true,
+      "b23-review": true,
+      "sft-full7473-lr1e5": true,
+      "sft-full7473-r16": true,
+      "sft-lora-r16-1226": true,
+      "train": true,
+      "test": true,
+      "test.lock": true,
+      "train.report.lock": true,
+      "run_baseline.py": true,
+      "previews": true,
+      "train_questions.csv": true,
+      "train_summary.json": true,
+      "test_questions.csv": true,
+      "test_summary.json": true,
+      "gsm-*.log": true,
+      "**/__pycache__": true,
+      "experiments/.peft-runtime": true
+    },
+    "search.exclude": {
+      "archive/**": true,
+      "experiments/**": true,
+      "data/**": true,
+      "reports/**": true
+    },
+    "[jsonl]": {
+      "editor.wordWrap": "on",
+      "editor.minimap.enabled": false
+    },
+    "files.readonlyInclude": {
+      "experiments/exp0[0-4]_*/**": true,
+      "archive/**": true,
+      "data/**": true
+    }
+  }
+}

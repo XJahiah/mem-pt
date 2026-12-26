@@ -1,0 +1,10 @@
+# Offline checks and pre-rendered reports use Python 3.11+ standard library only.
+# Optional for block-style YAML. The committed configs use the YAML 1.2 JSON subset.
+PyYAML==6.0.2
+# Training / rollout on Linux with CUDA. HPC3 already has these packages.
+torch==2.7.0; sys_platform == "linux"
+transformers==4.53.1; sys_platform == "linux"
+peft==0.15.2; sys_platform == "linux"
+accelerate==1.6.0; sys_platform == "linux"
+vllm==0.9.1; sys_platform == "linux"
+safetensors; sys_platform == "linux"

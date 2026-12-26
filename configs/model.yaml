@@ -1,0 +1,5 @@
+{
+  "name": "Qwen2.5-3B-Instruct",
+  "path": "~/mem-pt2/assets/base_model",
+  "config_sha256": "eed00b17e22553979d090fa492e587e92885e328914c8e0b0b78f0a0d3576b3b"
+}
